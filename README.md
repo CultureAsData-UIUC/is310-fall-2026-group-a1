@@ -8,15 +8,13 @@ Read our [Planning Document](/planning-document/planning-doc.md) here
 
 ---
 
-### Project Datasets
+## Project Datasets
 
-##### Author: Sara Johnson
+### Tiktok Explore Page - Dataset
 
-##### Tiktok Explore Page - Dataset
+#### Author: Sara Johnson
 
-Link to file: [Initial Dataset](initial-custom-dataset-and-audit-plan/sara)
-
-###### Dataset Summary 
+#### Dataset Summary 
 
 The fields here were determined after examining the data present when web-scraping the Tiktok Explore page on a fresh account . All initial data was scraped on 11/3/2026 from 12:00pm - 1:00pm.
 
@@ -37,27 +35,27 @@ The fields here were determined after examining the data present when web-scrapi
 
 *This data was collected on 11/3/2026 at 12:00pm - 1:00pm.*
 
+Link to file: [Initial Dataset](initial-custom-dataset-and-audit-plan/sara)
+
 ---
 
-##### Movie Popularity - Dataset
+### Movie Popularity - Dataset
 
-##### Author: Aashi Agarwal
+#### Author: Aashi Agarwal
 
-Link to file: [Initial Dataset](initial-custom-dataset-and-audit-plan/aashi/output/movie_reception_final.csv)
-
-###### Dataset Summary
+#### Dataset Summary
 
 This dataset has data on 60 movies with Rotten Tomatoes critics and audience scores, Letterboxd ratings, and a calculates gap between audience and critic reviews. Then the movies are classified into audience favored, critic favored, and similar reception, and there are 20 of each. I also added review themes and observartions for 53 movies (7 missing), based on a randomly selected review for the movies, to show things that numerical ratings alone may not show. This helps us compare how critics and audiences respond to movies differently, and across different platforms.
 
+Link to file: [Initial Dataset](initial-custom-dataset-and-audit-plan/aashi/output/movie_reception_final.csv)
+
 ---
 
-##### Insert title here ---------
+### Insert title here ---------
 
-##### Author: Aidan Lueken
+#### Author: Aidan Lueken
 
-Link to file: [Initial Dataset](initial-custom-dataset-and-audit-plan/aiden)
-
-###### Dataset Summary
+#### Dataset Summary
 
 This dataset was created by collecting Reddit comments discussing Dungeons & Dragons 4th Edition (D&D 4e) and Pathfinder. The dataset is intended to examine how tabletop roleplaying communities discuss different editions of games, particularly in relation to mechanics, combat, complexity, customization, and the overall player experience.
 
@@ -82,5 +80,7 @@ The current dataset contains **54 comments**, consisting of 31 comments from a D
 | Reddit Timestamp     | `reddit_timestamp`     | Timestamp associated with the comment, when available                      |
 | Parent Comment ID    | `parent_comment_id`    | Identifier of the comment that the comment replies to, when available      |
 | Sentiment Annotator  | `sentiment_annotator`  | Person or process responsible for assigning sentiment                      |
+
+Link to file: [Initial Dataset](initial-custom-dataset-and-audit-plan/aiden)
 
 ---
