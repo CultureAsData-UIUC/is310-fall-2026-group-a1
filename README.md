@@ -14,7 +14,7 @@ Read our [Planning Document](/planning-document/planning-doc.md) here
 
 Sara: [Initial Dataset](initial-custom-dataset-and-audit-plan/sara)
 
-###### Dataset Fields 
+###### Dataset Summary 
 
 The fields here were determined after examining the data present when web-scraping the Tiktok Explore page on a fresh account . All initial data was scraped on 11/3/2026 from 12:00pm - 1:00pm.
 
@@ -45,9 +45,13 @@ Aashi: [Initial Dataset](initial-custom-dataset-and-audit-plan/aashi/output/movi
 
 This dataset has data on 60 movies with Rotten Tomatoes critics and audience scores, Letterboxd ratings, and a calculates gap between audience and critic reviews. Then the movies are classified into audience favored, critic favored, and similar reception, and there are 20 of each. I also added review themes and observartions for 53 movies (7 missing), based on a randomly selected review for the movies, to show things that numerical ratings alone may not show. This helps us compare how critics and audiences respond to movies differently, and across different platforms.
 
+---
+
+##### Insert title here ---------
+
 ### Author: Aidan Lueken
 
-## Dataset Fields
+###### Dataset Summary
 
 This dataset was created by collecting Reddit comments discussing Dungeons & Dragons 4th Edition (D&D 4e) and Pathfinder. The dataset is intended to examine how tabletop roleplaying communities discuss different editions of games, particularly in relation to mechanics, combat, complexity, customization, and the overall player experience.
 
@@ -72,3 +76,5 @@ The current dataset contains **54 comments**, consisting of 31 comments from a D
 | Reddit Timestamp     | `reddit_timestamp`     | Timestamp associated with the comment, when available                      |
 | Parent Comment ID    | `parent_comment_id`    | Identifier of the comment that the comment replies to, when available      |
 | Sentiment Annotator  | `sentiment_annotator`  | Person or process responsible for assigning sentiment                      |
+
+---
