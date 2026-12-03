@@ -44,3 +44,31 @@ Aashi: [Initial Dataset](initial-custom-dataset-and-audit-plan/aashi/output/movi
 ###### Dataset Summary
 
 This dataset has data on 60 movies with Rotten Tomatoes critics and audience scores, Letterboxd ratings, and a calculates gap between audience and critic reviews. Then the movies are classified into audience favored, critic favored, and similar reception, and there are 20 of each. I also added review themes and observartions for 53 movies (7 missing), based on a randomly selected review for the movies, to show things that numerical ratings alone may not show. This helps us compare how critics and audiences respond to movies differently, and across different platforms.
+
+### Author: Aidan Lueken
+
+## Dataset Fields
+
+This dataset was created by collecting Reddit comments discussing Dungeons & Dragons 4th Edition (D&D 4e) and Pathfinder. The dataset is intended to examine how tabletop roleplaying communities discuss different editions of games, particularly in relation to mechanics, combat, complexity, customization, and the overall player experience.
+
+The current dataset contains **54 comments**, consisting of 31 comments from a D&D 4e discussion and 23 comments from a Pathfinder discussion. Comments were collected from Reddit discussion threads and manually organized into a CSV file.
+
+| Text                 | Raw                    | Description of Field                                                       |
+| -------------------- | ---------------------- | -------------------------------------------------------------------------- |
+| Index                | `index`                | Sequential index assigned to each row of the dataset                       |
+| Comment ID           | `id`                   | Unique identifier assigned to each comment in the dataset                  |
+| Subreddit            | `subreddit`            | Reddit community where the discussion originated                           |
+| Post ID              | `post_id`              | Identifier of the original Reddit discussion                               |
+| Edition Focus        | `edition_focus`        | Tabletop RPG edition or comparison discussed by the comment                |
+| Comment Text         | `comment_text`         | Original Reddit comment text collected for analysis                        |
+| Sentiment            | `sentiment`            | Coded sentiment of the comment toward the edition or topic being discussed |
+| Sentiment Confidence | `sentiment_confidence` | Confidence level assigned to the sentiment annotation                      |
+| Themes               | `themes`               | Main topics or themes identified within the comment                        |
+| Annotation Note      | `annotation_note`      | Additional notes explaining or contextualizing the annotation              |
+| Source URL           | `source_url`           | URL of the Reddit discussion from which the comment was collected          |
+| Collection Method    | `collection_method`    | Method used to obtain the comment                                          |
+| Reddit Score         | `reddit_score`         | Reddit score associated with the comment, when available                   |
+| Reddit Author        | `reddit_author`        | Reddit username associated with the comment, when available                |
+| Reddit Timestamp     | `reddit_timestamp`     | Timestamp associated with the comment, when available                      |
+| Parent Comment ID    | `parent_comment_id`    | Identifier of the comment that the comment replies to, when available      |
+| Sentiment Annotator  | `sentiment_annotator`  | Person or process responsible for assigning sentiment                      |
