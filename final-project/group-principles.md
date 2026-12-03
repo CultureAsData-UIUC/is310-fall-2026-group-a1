@@ -1,4 +1,4 @@
-# [Group Topic]: Collective Principles for Working With [Type of Cultural Data]
+# Popularity: Collective Principles for Working With [Type of Cultural Data]
 
 **Group:** A1 
 
