@@ -1,8 +1,10 @@
 # [Group Topic]: Collective Principles for Working With [Type of Cultural Data]
 
-**Group:** [Group name or number]  
-**Contributors:** [Names]  
-**Repository:** [GitHub repository URL]
+**Group:** A1 
+
+**Contributors:** Sara Johnson,  
+
+**Repository:** [GitHub repository URL](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a1/tree/main)
 
 ## Purpose and Scope
 
@@ -16,7 +18,7 @@ Briefly explain how the group's individual datasets, audits, scholarly sources, 
 Aim for approximately four to six substantive principles. Add or remove the repeated sections below as needed. Give each principle an action-oriented title that communicates useful guidance rather than naming a broad topic.
 -->
 
-## Principle 1: [Action-Oriented Title]
+## Principle 1: Popularity is Subjective
 
 **Claim:** State the principle in one or two sentences.
 
@@ -28,7 +30,7 @@ Aim for approximately four to six substantive principles. Add or remove the repe
 
 **Limits or disagreement:** Note situations where the principle may not apply cleanly or where group members reached different conclusions.
 
-## Principle 2: [Action-Oriented Title]
+## Principle 2: Infamy vs. Enjoyment in Determining Popularity
 
 **Claim:**
 
