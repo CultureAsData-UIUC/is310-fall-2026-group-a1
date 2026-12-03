@@ -10,9 +10,11 @@ Read our [Planning Document](/planning-document/planning-doc.md) here
 
 ### Project Datasets
 
+##### Author: Sara Johnson
+
 ##### Tiktok Explore Page - Dataset
 
-Sara: [Initial Dataset](initial-custom-dataset-and-audit-plan/sara)
+Link to file: [Initial Dataset](initial-custom-dataset-and-audit-plan/sara)
 
 ###### Dataset Summary 
 
@@ -39,7 +41,9 @@ The fields here were determined after examining the data present when web-scrapi
 
 ##### Movie Popularity - Dataset
 
-Aashi: [Initial Dataset](initial-custom-dataset-and-audit-plan/aashi/output/movie_reception_final.csv)
+##### Author: Aashi Agarwal
+
+Link to file: [Initial Dataset](initial-custom-dataset-and-audit-plan/aashi/output/movie_reception_final.csv)
 
 ###### Dataset Summary
 
@@ -49,7 +53,9 @@ This dataset has data on 60 movies with Rotten Tomatoes critics and audience sco
 
 ##### Insert title here ---------
 
-### Author: Aidan Lueken
+##### Author: Aidan Lueken
+
+Link to file: [Initial Dataset](initial-custom-dataset-and-audit-plan/aiden)
 
 ###### Dataset Summary
 
