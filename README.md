@@ -81,6 +81,6 @@ The current dataset contains **54 comments**, consisting of 31 comments from a D
 | Parent Comment ID    | `parent_comment_id`    | Identifier of the comment that the comment replies to, when available      |
 | Sentiment Annotator  | `sentiment_annotator`  | Person or process responsible for assigning sentiment                      |
 
-Link to file: [Initial Dataset](initial-custom-dataset-and-audit-plan/aiden)
+Link to file: [Initial Dataset](initial-custom-dataset-and-audit-plan/aidan)
 
 ---
