@@ -2,7 +2,7 @@
 
 **Group:** A1 
 
-**Contributors:** Sara Johnson, Aashi Agarwal  
+**Contributors:** Sara Johnson, Aashi Agarwal, Jack Miller, Aidan Lueken, Aadam Pinnow
 
 **Repository:** [GitHub repository URL](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a1/tree/main)
 
