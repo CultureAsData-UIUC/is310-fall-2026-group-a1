@@ -18,17 +18,26 @@ Briefly explain how the group's individual datasets, audits, scholarly sources, 
 Aim for approximately four to six substantive principles. Add or remove the repeated sections below as needed. Give each principle an action-oriented title that communicates useful guidance rather than naming a broad topic.
 -->
 
-## Principle 1: Popularity is Subjective
+## Principle 1: Popularity is subjective - How does the definition of popularity drive data collection?
 
-**Claim:** State the principle in one or two sentences.
+**Claim:** Popularity depends on who is evaluating a cultural object and how their opinions or engagement are measured. Different definitions of popularity can produce different conclusions about the same cultural object.
 
-**Why it matters:** Explain the cultural, methodological, technical, or ethical problem this principle addresses.
+**Why it matters:** The way researchers define popularity determines which platforms, populations, and metrics they collect data from. Every one of these choices shape whose opinions are represented/excluded.
 
-**Evidence:** Connect the principle to specific examples from your individual projects and relevant scholarship.
+**Evidence:** 
+1. Aashi - movie reception across Rotten Tomatoes critics, Rotten Tomatoes audiences, and Letterboxd users. Angel has fallen has a 93% audience score but a 38% critic score. Captain Marvel has a 79% critic score and 45% audience score. This shows how using opinions from different populations can produce a completely different representation of movie reception. Angel has fallen has a 93% audience approval and only 535 ratings in Letterboxd dataset, and Midsommar has 63% audience approval but has 4744 ratings. So if popularity is defined as positive reception or engagement can also show how some movies may seem more popular.
+2. Aadam - Due to the rise in streaming and music algorithms, music popularity has become a lot more segmented within communities. Certain songs can become cultural phenomenons in some circles and be completely unknown by the general public. The current #1 song on the Billboard Hot 100, Choosin’ Texas, has broken the record for the most amount of weeks at #1, yet a significant number of people haven’t heard it due to the nature of country music being its own closed off ecosystem.
 
-**Recommended practice:** Explain what a future researcher should do.
+**Recommended practice:**
+- Clearly define popularity before collection data
+- Identify whose perspective the data represents
+- Consider multiple measures of popularity rather than a single metric
+- Document why particular platforms and metrics were selected
 
-**Limits or disagreement:** Note situations where the principle may not apply cleanly or where group members reached different conclusions.
+**Limits or disagreement:** 
+- Different platforms and metrics are not always directly comparable
+- Data availability may restrict hop popularity can be measured
+- A single metric can still be appropriate for a narrowly defined research question
 
 ## Principle 2: Infamy vs. Enjoyment in Determining Popularity
 
