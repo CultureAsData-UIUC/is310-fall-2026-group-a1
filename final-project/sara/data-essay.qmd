@@ -1,9 +1,11 @@
 ---
-title: "Your Data Essay Title"
-subtitle: "Optional subtitle"
-author: "Your Name" # Update to your preferred name or pseudonym. You do not need to use your full name.
+title: "Investigating TikTok's Explore Page"
+subtitle: "What does TikTok feature to guest users on it's explore page? What does that say about popularity on the Internet in 2026?"
+author:
+  - name: "Sara Johnson"
+    url: "https://github.com/sgjohnson455"
 date: "2026-12-11" # Update to the date you submit your final essay
-group: "A1" # Update to your group number
+group: "A1" 
 format:
   html:
     toc: true
@@ -11,40 +13,26 @@ format:
     embed-resources: true
 ---
 
-<!--
-Use this template for writing and submitting your final data essay. You are welcome to rename sections when that improves the essay's flow, but make sure the required ideas remain visible. Delete all instructional comments before submitting the final version. You may add additional sections or appendices as needed. You may also include a small
-number of additional figures or tables.
-
-Submit this essay and all of its supporting files in your own folder within your group's GitHub repository. Keep images, code, notebooks, and data as separate files; do not paste complete programs or encoded image data into the essay. A recommended structure is:
-
-your-folder/
-  data-essay.qmd
-  README.md
-  images/
-  code/
-  notebooks/
-  data/
-
-Please use relative paths so the essay works both locally and after it is published. For example, an image saved at `your-folder/images/ratings-chart.png` can be included from `data-essay.qmd` with `![Alt text](images/ratings-chart.png)`. Link to a complete script with `[View the analysis script](code/analyze_data.py)`. You may include code excerpts in the essay, but the complete runnable version should remain in the `code/` or `notebooks/` folder.
--->
-
-::: {.callout-important}
-## Data Essay Length
-
-Your final data essay should be approximately **1,500 words and must not exceed 1,750 words**. References, figure captions, tables, and code do not count toward this limit.
-
-Prioritize specific evidence from your datasets, code, and project process over general background or broad claims. Include at least two concrete examples from your data, a meaningful methodological decision or failure, relevant computational evidence, and an important limitation or unresolved uncertainty.
-
-*Delete this instructional callout before submitting your final essay.*
-:::
-
 ## Introduction
 
-<!--
-Introduce the cultural topic, the central question, and your main argument. Briefly identify both the dataset you created and the existing data you audited. Explain why examining them together matters. You may also include some of the documentation or background research you produced for Milestone 1.
--->
+TikTok is a platform for users to upload and share short-form video content. As of 2026, Tiktok currently has 2.21 billion monthly active users globally (https://www.demandsage.com/tiktok-user-statistics/). 
+
+I am one of those 2.21 billion users, and I personally often use the app to like videos, share content with my friends, and keep collections of helpful videos related to my hobbies, like recipe videos, gaming tips, and fashion guides.
+
+With so many users and with features to track video engagement such as comments, likes, and saves, TikTok has a wealth of data pertaining to trends and popular content. However, the platform only offers this data to researchers through [Tiktok API for Business Developers](https://business-api.tiktok.com/portal), which is a service that requires approval for scopes to access. Furthermore, there is a lot of cultural data that remains untagged/undocumented, such as the prevalence of AI-generated content. 
+
+My research questions for this project became:
+
+- What content is served to new users?
+- What is the prevalence of AI-generation in videos, and how does that affect popularity?
+- Can we determine meaningful relationships between video topics and AI-generated influence?
+
+
+
 
 ## Creating the Custom Dataset
+
+
 
 <!--
 Explain:
