@@ -35,7 +35,23 @@ Pausing on a video, even if I left the tab, would likely bias the algorithm. So 
 
 To collect data without scrolling, I used Playwright with Chromium to open a guest instance of the Tiktok Explore page. Once the instance of Chromium was launched, I had the scraper capture page responses sent as the page loaded in, then closed the instance of Chromium. Each pass of the tool typically yielded around 25-35 video links which I could then pursue and scrape for statistics. 
 
-My full method for this data collection, including known limitations and disclaimers is outlined in my [collecting.ipynb file](notebooks/collecting.ipynb). In the data folder of this project, the raw data from these passes is listed as "1_raw_explore_videos.csv"
+My full method for this data collection, including known limitations and disclaimers is outlined in my [collecting.ipynb file](notebooks/collecting.ipynb). In the data folder of this project, the raw data from these passes is listed as "[public_1_raw_explore_videos.csv](data/public_1_raw_explore_videos.csv)".
+
+The fields for the data that was created from this step are here:
+
+| Text | Raw | Description of Field |
+| -------- | -------- | -------- |
+| Video  | `video_id`   | Anonymized Id of the video; duplicated videos will share the same anonymized id |
+| Description   | `description`   | Description of the video  |
+| Created   | `created`   | Time when video was posted to the platform   |
+| Video Duration   | `duration_sec`  | Duration in seconds of the video   |
+| Views   | `views`   | Number of views at time of collection (see below)   |
+| Likes   | `likes`   | Number of likes on the video at time of recording (see below)  |
+| Comments   | `comments`   | Number of comments on the video at time of recording (see below)  |
+| Shares   | `shares`   | Number of shares on the video at time of recording (see below)   |
+| Saves   | `saves`   | Number of saves on the video at time of recording (see below)   |
+| Music   | `music`  | Background audio used in the video - listed as original sound if one is not used  |
+| Hashtags   | `hashtags`   | List of hashtags attached to the video (which may also be present in the description)  |
 
 ## Auditing Existing Culture as Data
 
@@ -43,9 +59,30 @@ One notable thing about our raw data is that I collected duplicate video informa
 
 From there, I now had a list of unique videos I could begin to culturally audit. Looking at the list of videos, I first noticed that some descriptions of videos were in languages other than English. To get languages for each video, I used the python library langdetect to update a new column of languages per video. Later, when I was going through the videos by hand to check if the codes were correct, one video initially caught my eye.
 
-{{< video images/tiktok-videos/suspicious.mov >}}
+::: {style="display: flex; justify-content: center;"}
+{{< video /images/tiktok-videos/suspicious.mp4 width="300" >}}
+:::
+
+This is one in a series of infamously AI-generated videos. I won't go into the AI 'character' here too much, but considering the video appeared to be fully AI-generated, I assumed the audio was AI-generated as well. If this were true, did this count as an English language video if the AI was generating muffled English sounding speech? In this video however, we clearly hear English words. 
+
+After some investigation, I discovered the audio in the background is actually a [real song](https://genius.com/Chef-boy-and-e-40-gang-gang-gangland-lyrics). However, this example is what inspired me to begin tagging videos with AI labels, as I soon ran into similar videos. 
+
+The labels I created for tagging videos are as follows:
+
+| Tag | Definition |
+| -------- | -------- |
+| `no_ai`  | No AI use was detected in any stage of video creation |
+| `ai_voice`  | AI voiceover was used (for the purposes of this study, any generated voice regardless of method will be considered here) |
+| `ai_audio`  | AI song is present in accompanying video audio |
+| `ai_visuals`  | Visuals of the video are fully generated using AI and cut together; sound is not present or borrows a non_AI audio|
+| `partial_visuals`  | Some, but not all of the visuals in the video are generated using AI |
+| `fully_generated`  | Video is an uncut clip fully generated using AI |
+
+The final result with code linked to steps can be found in [auditing.ipynb file](notebooks/collecting.ipynb). The data created from this process is stored in "[public_4_hand_audited.csv](data/public_4_hand_audited.csv)".
 
 ## What the Datasets Reveal Together
+
+Once I had collected and audited all my data, my next step was to investigate our research questions from the introduction.
 
 
 

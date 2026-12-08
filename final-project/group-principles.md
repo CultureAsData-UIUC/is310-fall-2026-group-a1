@@ -1,4 +1,4 @@
-# Popularity: Collective Principles for Working With [Type of Cultural Data]
+# Popularity: Collective Principles for Working With Popularity
 
 **Group:** A1 
 
@@ -8,11 +8,15 @@
 
 ## Purpose and Scope
 
-Explain which area of cultural data these principles address, who might use them, and what kinds of projects or sources they cover. State important boundaries: what falls outside their scope?
+These principles aim to address key considerations in gathering and interpreting cultural data, with the hopes of improving clarity of results through specific and targeted definitions.  
+
+As our projects are specifically exploring topics relating to popularity, other topics similarly relating to popularity would fall within the scope of these principles.  Potentially, topics that are analogous could borrow from these principles, though they should be cautioned that it will not be a 1:1 transference of values and practices.  
 
 ## How We Developed These Principles
 
-Briefly explain how the group's individual datasets, audits, scholarly sources, discussions, and revisions informed the principles. Identify important disagreements or differences among the projects rather than forcing complete consensus.
+To develop these principles, we started with each group member going one by one sharing their topic; why they chose it, their process collecting data, and what they've found so far.  As each person shared, common themes and experiences started popping up.  From there, we delved into those commonalities to see what we all felt was of relevance to more than just our specific experiences.  
+
+Of note is the fact that not everyone's project 100% reflects these principles.  For example, not everyone was looking at audience enjoyment, and so not everyone needed to consider Principle 2: Infamy vs Enjoyment.  However, despite this lack of complete uniformity, we do still agree that all of these are important core ideas to consider when approaching projects, questions, and research that has to do with popularity.  
 
 <!--
 Aim for approximately four to six substantive principles. Add or remove the repeated sections below as needed. Give each principle an action-oriented title that communicates useful guidance rather than naming a broad topic.
@@ -28,61 +32,63 @@ Aim for approximately four to six substantive principles. Add or remove the repe
 1. Aashi - movie reception across Rotten Tomatoes critics, Rotten Tomatoes audiences, and Letterboxd users. Angel has fallen has a 93% audience score but a 38% critic score. Captain Marvel has a 79% critic score and 45% audience score. This shows how using opinions from different populations can produce a completely different representation of movie reception. Angel has fallen has a 93% audience approval and only 535 ratings in Letterboxd dataset, and Midsommar has 63% audience approval but has 4744 ratings. So if popularity is defined as positive reception or engagement can also show how some movies may seem more popular.
 2. Aadam - Due to the rise in streaming and music algorithms, music popularity has become a lot more segmented within communities. Certain songs can become cultural phenomenons in some circles and be completely unknown by the general public. The current #1 song on the Billboard Hot 100, Choosin’ Texas, has broken the record for the most amount of weeks at #1, yet a significant number of people haven’t heard it due to the nature of country music being its own closed off ecosystem.
 
-**Recommended practice:**
-- Clearly define popularity before collection data
-- Identify whose perspective the data represents
-- Consider multiple measures of popularity rather than a single metric
-- Document why particular platforms and metrics were selected
+**Recommended practices:**
+- Clearly define popularity before collection data.
+- Identify whose perspective the data represents.
+- Consider multiple measures of popularity rather than a single metric.
+- Document why particular platforms and metrics were selected.
 
-**Limits or disagreement:** 
-- Different platforms and metrics are not always directly comparable
-- Data availability may restrict hop popularity can be measured
-- A single metric can still be appropriate for a narrowly defined research question
+**Limits or disagreements:** 
+- Different platforms and metrics are not always directly comparable.
+- Data availability may restrict hop popularity can be measured.
+- A single metric can still be appropriate for a narrowly defined research question. 
 
 ## Principle 2: Infamy vs. Enjoyment in Determining Popularity
 
-**Claim:** Popularity does not necessarily reflect how much something is enjoyed - cultural objects can gain attention through positive reception, negative reception, or controvery
+**Claim:** Popularity does not necessarily reflect how much something is enjoyed - cultural objects can gain attention through positive reception, negative reception, or controversy.
 
 **Why it matters:**
 Metrics such as streams and engagement don’t always distinguish between positive/negative attention. Using high engagement as evidence of enjoyment can lead to misleading conclusions about cultural reception.
+
 **Evidence:**
 1. Aadam - There are many examples of songs that ended up being iconic but didn’t make it to the top of the charts, as well as songs that went #1 but were ultimately forgotten. Songs like Journey’s “Don’t Stop Believin’” and Queen’s “Bohemian Rhapsody” never hit #1 but are regarded as two of the most popular songs of all time, while a song like “Lovin on Me” by Jack Harlow went #1 for multiple weeks a couple years ago but was soon forgotten.
-2. Aidan - The Dungeons and Dragons community’s viewpoint on their most infamous edition of their beloved game is that of a negative mark on an otherwise loved game by the majority of the community.
-While this community has a variety of an opinion as to what could be the best edition, they are very clear on what is the worst edition.
+2. Aidan - The Dungeons and Dragons community’s viewpoint on their most infamous edition of their beloved game is that of a negative mark on an otherwise loved game by the majority of the community. \
+While this community has a variety of an opinion as to what could be the best edition, they are very clear on what is the worst edition. \
 The Pathfinder community has a viewpoint that is more about constructive criticism than simply complaining about the edition and its flaws.
 
-**Recommended practice:**
- - Decide if infamy is relevant for data collection
- - Identify which perspective is being used
- - Consider both measures of popularity rather than one of them
- - Document why particular platforms and metrics were selected
+**Recommended practices:**
+ - Decide if infamy is relevant for data collection.
+ - Identify which perspective is being used.
+ - Consider both measures of popularity rather than one of them.
+ - Document why particular platforms and metrics were selected.
 
-**Limits or disagreement:**
- - It can be hard to quantify something's "cultural popularity"
- - Some things are very popular in some communities but completely unknown in others
-## Principle 3: [Action-Oriented Title]
+**Limits or disagreements:**
+ - It can be hard to quantify something's "cultural popularity."
+ - Some things are very popular in some communities but completely unknown in others.
+ 
+## Principle 3: Barriers to Accessing Data
 
-**Claim:**
+**Claim:** Corporate security and private access to important data areas can make answering questions difficult without vast resources and funding.
 
-**Why it matters:**
-
-**Evidence:**
-
-**Recommended practice:**
-
-**Limits or disagreement:**
-
-## Principle 4: [Action-Oriented Title]
-
-**Claim:**
-
-**Why it matters:**
+**Why it matters:** Limited data access can lead to incomplete or biased representations of popularity, restricting what researchers can study and the conclusions they can draw. 
 
 **Evidence:**
+1. Aidan - My initial interest in Table Top Roleplaying Games as research came from an interest in the quantitative sales data of different games. This interest became impossible to do further research when it became clear that these companies have no interest in publicly sharing their sales data for people like me to compare against others in their same industry. \
+I had to pivot to researching the qualitative data concerning how people in different game’s communities felt about their respective systems. This finally led me to study infamy in different TTRPGs instead of quantitative popularity in these games.
+2. Sara - AI is a tool that has been utilized to create videos across TikTok. While TikTok appears to have an integrated system for tagging AI videos, this content is not always tagged properly, especially for edited videos. Here we can explore how AI presence can affect video popularity.
+3. Jack - Of 60 audio dramas analyzed from Pocket Casts, only 3 had a tag other than Fiction, regardless of genre.  \
+In order to get more accurate data, I had to manually analyze the summaries, looking for common genre names or synonyms (ex: ‘eldritch’ and ‘terror’ were both counted as Horror).  However, this is imperfect, as not every genre is explicitly defined, or may be inaccurately assigned. \
+This causes challenges in discerning and inferring about trends in popularity of some genres over others in the audio drama medium.  
 
-**Recommended practice:**
+**Recommended practices:**
+- Research if others have collected similar data in a third-party source.
+- Re-scope to find questions that can be answered more easily.
+- Incorporate sources of qualitative data if quantitative is lacking.
 
-**Limits or disagreement:**
+**Limits or disagreements:**
+- This can leave certain questions unanswerable.
+- Data availability may restrict how popularity can be measured.
+- Certain areas are harder to access than others which leads to skewed areas of research.
 
 ## Shared Resources
 
