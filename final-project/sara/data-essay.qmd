@@ -35,14 +35,13 @@ Pausing on a video, even if I left the tab, would likely bias the algorithm. So 
 
 To collect data without scrolling, I used Playwright with Chromium to open a guest instance of the Tiktok Explore page. Once the instance of Chromium was launched, I had the scraper capture page responses sent as the page loaded in, then closed the instance of Chromium. Each pass of the tool typically yielded around 25-35 video links which I could then pursue and scrape for statistics. 
 
-My full method for this data collection, including known limitations and disclaimers is outlined in my [collecting.ipynb file](notebooks/collecting.ipynb). In the data folder of this project, the raw data from these passes is listed as "[1_raw_explore_videos.csv](data/1_raw_explore_videos.csv)".
+My full method for this data collection, including known limitations and disclaimers is outlined in my [collecting.ipynb file](notebooks/collecting.ipynb). In the data folder of this project, the raw data from these passes is listed as "[public_1_raw_explore_videos.csv](data/public_1_raw_explore_videos.csv)".
 
 The fields for the data that was created from this step are here:
 
 | Text | Raw | Description of Field |
 | -------- | -------- | -------- |
-| Video  | `video_id`   | Id of the Video; Can be used with author to find specific videos  |
-| Author   | `author`  | Username/Creator of the video   |
+| Video  | `video_id`   | Anonymized Id of the video; duplicated videos will share the same anonymized id |
 | Description   | `description`   | Description of the video  |
 | Created   | `created`   | Time when video was posted to the platform   |
 | Video Duration   | `duration_sec`  | Duration in seconds of the video   |
@@ -79,7 +78,7 @@ The labels I created for tagging videos are as follows:
 | `partial_visuals`  | Some, but not all of the visuals in the video are generated using AI |
 | `fully_generated`  | Video is an uncut clip fully generated using AI |
 
-The final result with code linked to steps can be found in [auditing.ipynb file](notebooks/collecting.ipynb). The data created from this process is stored in "[4_hand_audited.csv](data/4_hand_audited.csv)".
+The final result with code linked to steps can be found in [auditing.ipynb file](notebooks/collecting.ipynb). The data created from this process is stored in "[public_4_hand_audited.csv](data/public_4_hand_audited.csv)".
 
 ## What the Datasets Reveal Together
 
