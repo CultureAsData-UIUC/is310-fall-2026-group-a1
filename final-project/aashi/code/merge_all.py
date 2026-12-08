@@ -1,8 +1,8 @@
 
 import pandas as pd
 
-movies = pd.read_csv("output/movie_annotations.csv")
-reviews = pd.read_csv("output/selected_reviews.csv")
+movies = pd.read_csv("data/movie_annotations.csv")
+reviews = pd.read_csv("data/selected_reviews.csv")
 annotations = pd.read_csv("data/review_annotations.csv")
 
 movies["rt_id"] = movies["url"].str.split("/m/").str[-1]
@@ -40,7 +40,7 @@ df = pd.merge(movies, reviews, on="rt_id", how="left")
 
 df = pd.merge(df, annotations, on="rt_id", how="left")
 
-df.to_csv("output/final_movie_dataset.csv", index=False)
+df.to_csv("data/final_movie_dataset.csv", index=False)
 
 print("Total movies:", len(df))
 print("Reviews available:", df["review_text"].notna().sum())
@@ -55,7 +55,7 @@ print(df[[
 
 final = df.drop(columns=["review_text"])
 
-final.to_csv("output/movie_reception_final.csv", index=False)
+final.to_csv("data/movie_reception_final.csv", index=False)
 
 print("Final dataset:", len(final))
 print("Missing review themes:", final["review_theme"].isna().sum())
