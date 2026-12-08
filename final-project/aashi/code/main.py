@@ -109,7 +109,7 @@ movies = movies[[
 
 movies = movies.sort_values("title")
 
-movies.to_csv("output/movie_sample_60.csv", index=False)
+movies.to_csv("data/movie_sample_60.csv", index=False)
 
 check = movies[[
     "title",
@@ -119,7 +119,7 @@ check = movies[[
     "url"
 ]]
 
-check.to_csv("output/check_matches.csv", index=False)
+check.to_csv("data/check_matches.csv", index=False)
 
 movies["gap_reasoning"] = ""
 movies["review_url"] = ""
@@ -128,10 +128,10 @@ movies["review_theme"] = ""
 movies["review_observation"] = ""
 movies["annotation_status"] = "Pending"
 
-if not os.path.exists("output/movie_annotations.csv"):
-    movies.to_csv("output/movie_annotations.csv", index=False)
+if not os.path.exists("data/movie_annotations.csv"):
+    movies.to_csv("data/movie_annotations.csv", index=False)
 
-annotations = pd.read_csv("output/movie_annotations.csv")
+annotations = pd.read_csv("data/movie_annotations.csv")
 
 annotations["gap_reasoning"] = annotations["gap_reasoning"].astype("string")
 
@@ -149,7 +149,7 @@ for i in annotations.index:
 
     annotations.loc[i, "gap_reasoning"] = reasoning
 
-annotations.to_csv("output/movie_annotations.csv", index=False)
+annotations.to_csv("data/movie_annotations.csv", index=False)
 
 reviews = pd.read_csv(
     "data/rotten_tomatoes_movie_reviews.csv",
@@ -201,7 +201,7 @@ review_data = pd.merge(
     how="left"
 )
 
-review_data.to_csv("output/selected_reviews.csv", index=False)
+review_data.to_csv("data/selected_reviews.csv", index=False)
 
 print("Movies with usable reviews:", review_data["reviewText"].notna().sum())
 
