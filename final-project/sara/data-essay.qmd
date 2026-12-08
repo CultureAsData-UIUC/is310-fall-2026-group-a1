@@ -27,50 +27,32 @@ My research questions for this project became:
 - What is the prevalence of AI-generation in videos, and how does that affect popularity?
 - Can we determine meaningful relationships between video topics and AI-generated influence?
 
-
-
-
 ## Creating the Custom Dataset
 
+In order to get a read on what TikTok’s algorithm determines is ‘popular’ content, I decided my best bet would be the Explore page. Initially, I imagined my method for collecting video data would be to scroll through TikTok, note important metrics from the video, or even scrape them per video, and do this around 50 times. However, when I tried to implement my methods, I ran into some problems.
 
+Pausing on a video, even if I left the tab, would likely bias the algorithm. So I needed a method to nearly instantaneously collect video data. Also, using an account that I owned and had scrolling history on would also bias further data. For my study then, I needed to use a fresh/guest account. To fix both these problems, I investigated using a web scraper to achieve both courses of action.
 
-<!--
-Explain:
-- what cultural materials you selected and where they came from;
-- how those materials became a working representation;
-- how that representation became structured records;
-- what your fields, categories, values, and identifiers mean;
-- what you included or excluded and which choices required interpretation;
-- how computation helped you collect, structure, or check the data.
-- how your process changed over time and any pivots you made in response to challenges or discoveries.
+To collect data without scrolling, I used Playwright with Chromium to open a guest instance of the Tiktok Explore page. Once the instance of Chromium was launched, I had the scraper capture page responses sent as the page loaded in, then closed the instance of Chromium. Each pass of the tool typically yielded around 25-35 video links which I could then pursue and scrape for statistics. 
 
-Link to the complete dataset, documentation, notebook, and supporting code in your group's GitHub repository. You are welcome to use supporting visualizations or tables or code excerpts to illustrate your process, but do not include the complete dataset or code in the essay. You may also reuse some of the documentation you produced for Milestone 2.
--->
+My full method for this data collection, including known limitations and disclaimers is outlined in my [collecting.ipynb file](notebooks/collecting.ipynb). In the data folder of this project, the raw data from these passes is listed as "1_raw_explore_videos.csv"
 
 ## Auditing Existing Culture as Data
 
-<!--
-Identify who created or maintains the existing data, why it was created, and what sources it represents. Explain your audit question, computational method, evidence, and findings. Discuss provenance, categories, omissions, distortions,
-access conditions, or other relevant limitations.
--->
+One notable thing about our raw data is that I collected duplicate video information. This suggests that Tiktok does pull from some kind of list when selecting Explore page videos, considering the wealth of videos on the platform and the repetition of more than a few videos in this set. However, for me to meaningfully audit this data per video, I needed to remove the duplicate entries. I de-duplicated my raw data based on fully duplicated entries, which gave me a list with some repeated entries but with new stats. In order to get a fully unique list, I further de-duplicated by video id. 
+
+From there, I now had a list of unique videos I could begin to culturally audit. Looking at the list of videos, I first noticed that some descriptions of videos were in languages other than English. To get languages for each video, I used the python library langdetect to update a new column of languages per video. Later, when I was going through the videos by hand to check if the codes were correct, one video initially caught my eye.
+
+{{< video images/tiktok-videos/suspicious.mov >}}
 
 ## What the Datasets Reveal Together
 
-<!--
-Synthesize rather than repeat the preceding sections. How did creating your own data change how you evaluated existing data? How did the audit change your own categories, documentation, or analysis? Explain whether the datasets can be meaningfully compared or joined and what their relationship reveals.
--->
 
 
 ## Limits, Ethics, and Uncertainty
 
-<!-- Explain what remains absent, ambiguous, uncertain, inaccessible, or unresolved. Discuss ethical issues, consequential classification choices, revisions, failed methods, and any use of AI or other computational tools. State how those tools were checked, accepted, rejected, or revised.
--->
-
 ## Conclusion
 
-<!--
-Return to the central question and explain the essay's most important finding. What should readers understand differently about this cultural material after seeing how it became data?
--->
 
 ## Reproducibility and Reuse
 
