@@ -41,16 +41,25 @@ Aim for approximately four to six substantive principles. Add or remove the repe
 
 ## Principle 2: Infamy vs. Enjoyment in Determining Popularity
 
-**Claim:**
+**Claim:** Popularity does not necessarily reflect how much something is enjoyed - cultural objects can gain attention through positive reception, negative reception, or controvery
 
 **Why it matters:**
-
+Metrics such as streams and engagement don’t always distinguish between positive/negative attention. Using high engagement as evidence of enjoyment can lead to misleading conclusions about cultural reception.
 **Evidence:**
+1. Aadam - There are many examples of songs that ended up being iconic but didn’t make it to the top of the charts, as well as songs that went #1 but were ultimately forgotten. Songs like Journey’s “Don’t Stop Believin’” and Queen’s “Bohemian Rhapsody” never hit #1 but are regarded as two of the most popular songs of all time, while a song like “Lovin on Me” by Jack Harlow went #1 for multiple weeks a couple years ago but was soon forgotten.
+2. Aidan - The Dungeons and Dragons community’s viewpoint on their most infamous edition of their beloved game is that of a negative mark on an otherwise loved game by the majority of the community.
+While this community has a variety of an opinion as to what could be the best edition, they are very clear on what is the worst edition.
+The Pathfinder community has a viewpoint that is more about constructive criticism than simply complaining about the edition and its flaws.
 
 **Recommended practice:**
+ - Decide if infamy is relevant for data collection
+ - Identify which perspective is being used
+ - Consider both measures of popularity rather than one of them
+ - Document why particular platforms and metrics were selected
 
 **Limits or disagreement:**
-
+ - It can be hard to quantify something's "cultural popularity"
+ - Some things are very popular in some communities but completely unknown in others
 ## Principle 3: [Action-Oriented Title]
 
 **Claim:**
