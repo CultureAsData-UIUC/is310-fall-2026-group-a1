@@ -1,0 +1,3 @@
+# aashi project requirements
+pandas
+pyarrow
