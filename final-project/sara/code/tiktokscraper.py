@@ -14,7 +14,7 @@ EXPLORE_URL = "https://www.tiktok.com/explore"
 REQUEST_DELAY = 2  # seconds
 
 #Self Identification -----
-USER_AGENT = "is310-course-scraper/1.0 (student project; sjohn241@illinois.edu)"
+USER_AGENT = "[INSERT HEADER HERE]"
 
 # Set up console for rich console
 console = Console()
@@ -64,7 +64,7 @@ def show_video(video):
     console.print(table)
 
 # Save video information (overwrites exisiting file)
-def save_csv(videos, filename="explore_videos.csv"):
+def save_csv(videos, filename="1_raw_explore_videos.csv"):
     #check if file exists and is populated
     file_exists = os.path.isfile(filename) and os.path.getsize(filename) > 0
     with open(filename, "a", newline="", encoding="utf-8") as f:
