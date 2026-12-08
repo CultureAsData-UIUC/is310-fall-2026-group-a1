@@ -8,13 +8,24 @@ from rich.console import Console
 from rich.table import Table
 import random
 
-
-# Constants --------------------------------
-EXPLORE_URL = "https://www.tiktok.com/explore"
-REQUEST_DELAY = 2  # seconds
+# EDIT THESE ////////////////////////////////////
 
 #Self Identification -----
 USER_AGENT = "[INSERT HEADER HERE]"
+
+#Address to write file out to
+FILE_TO_WRITE_OUT_TO = "filename.csv"
+
+
+# END OF EDIT THESE ////////////////////////////////////
+
+
+
+
+# Constants --------------------------------
+EXPLORE_URL = "https://www.tiktok.com/explore"
+REQUEST_DELAY = 2  # seconds\
+
 
 # Set up console for rich console
 console = Console()
@@ -63,8 +74,8 @@ def show_video(video):
         table.add_row(key, str(value))
     console.print(table)
 
-# Save video information (overwrites exisiting file)
-def save_csv(videos, filename="1_raw_explore_videos.csv"):
+# Save video information (appends exisiting file)
+def save_csv(videos, filename=FILE_TO_WRITE_OUT_TO):
     #check if file exists and is populated
     file_exists = os.path.isfile(filename) and os.path.getsize(filename) > 0
     with open(filename, "a", newline="", encoding="utf-8") as f:
