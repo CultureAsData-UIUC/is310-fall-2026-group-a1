@@ -1,6 +1,6 @@
 ---
 title: "Looking into Edition Discussions in Different Table Top Communities"
-subtitle: "How negative reputations and controversy contribute to the cultural popularity of tabletop roleplaying game editions?"
+subtitle: "How negative reputations and controversy contribute to the cultural popularity of tabletop roleplaying game editions"
 author:
   - name: "Aidan Lueken"
     url: "https://github.com/aidangl"
@@ -83,25 +83,18 @@ The most important finding is that neither dataset provides a complete or neutra
 
 ## Reproducibility and Reuse
 
-- **Group repository:** [Repository name](https://github.com/)
-- **Custom dataset:** [Dataset filename or folder](https://github.com/)
-- **Notebook and code:** [Notebook or code folder](https://github.com/)
-- **Documentation:** [README or data dictionary](https://github.com/)
+- **Group repository:** [IS310 Fall 2026 Group A1](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a1)
+- **Custom dataset:** [mixed_comments_annotated](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a1/blob/main/final-project/aidan/data/mixed_comments_annotated.csv)
+- **Notebook and code:** [notebooks](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a1/tree/main/final-project/aidan/notebooks)
+- **Documentation:** [README](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a1/blob/main/final-project/aidan/README.md)
 - **License and reuse conditions:** Replace this text with the relevant license and any ethical or practical limits on reuse.
-- **Suggested citation:** Replace this text with a citation for your dataset and essay.
+- **Suggested citation:** Lueken, A. (2026). Looking into Edition Discussions in Different Tabletop Communities: How negative reputations and controversy contribute to the cultural popularity of tabletop roleplaying game editions. Group A1, IS 310..
 
 ## Works Cited
 
-<!--
-List the scholarship and cultural sources cited in the essay using one consistent citation style.
+Gliniecka, Martyna. “The Ethics of Publicly Available Data Research: A Situated Ethics Framework for Reddit.” Social Media + Society, vol. 9, no. 3, 2023. https://doi.org/10.1177/20563051231192021.
 
-Markdown footnotes can provide brief clarifications without interrupting the main argument. Add the marker immediately after the relevant sentence:
+Magnan, Samuel. “1 Million Reddit Comments from 40 Subreddits.” Kaggle, https://www.kaggle.com/datasets/smagnan/1-million-reddit-comments-from-40-subreddits.
 
-This category changed during the data-cleaning process.[^category-note]
-
-Then define the note on its own line elsewhere in the document:
-
-[^category-note]: The original category combined adaptations with Tolkien's published works, so I divided it into two fields.
-
-Footnotes should supplement the essay. Put complete citations in the Works Cited section using one consistent citation style.
--->
+Reddit. “Why Is 4th Edition So Hated?” r/DnD, https://www.reddit.com/r/DnD/comments/1dsibb7/why_is_4th_edition_so_hated/.
+Reddit. “Pathfinder 1e vs. 2e complexity” r/Pathfinder, https://www.reddit.com/r/Pathfinder/comments/1p6c08o/pathfinder_1e_vs_2e_complexity/
