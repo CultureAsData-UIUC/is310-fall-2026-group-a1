@@ -1,10 +1,10 @@
 ---
-title: "Looking into Edition Discussions in Different Communities"
-subtitle: "What do different communities think about their least popular edition and how do they go about discussing it?"
+title: "Looking into Edition Discussions in Different Table Top Communities"
+subtitle: "How negative reputations and controversy contribute to the cultural popularity of tabletop roleplaying game editions?"
 author:
   - name: "Aidan Lueken"
-    url: "https://github.com/AidanGL"
-date: "2026-12-11" # Update to the date you submit your final essay
+    url: "https://github.com/aidangl"
+date: "2026-12-10" # Update to the date you submit your final essay
 group: "A1" 
 format:
   html:
@@ -15,49 +15,71 @@ format:
 
 ## Introduction
 
+Popularity is often understood as a measure of how much something is liked, but cultural popularity does not always come from positive attention. Some products, media, and cultural movements remain widely discussed because of controversy, criticism, or negative reputations. This is particularly interesting in tabletop roleplaying games, where different editions can create strong disagreements among players about the direction a game should take. An edition might be remembered less for its successes and more for the criticism surrounding its mechanics, design philosophy, or departure from earlier traditions. Despite this negative reputation, the edition can remain an important part of the community's discussions.
 
+For this project, I wanted to examine popularity through the lens of infamy. Rather than simply determining which tabletop RPG editions players prefer, I am interested in how negatively received editions maintain cultural relevance through continued discussion. My central question is how negative attention and infamy contribute to the popularity of tabletop RPG editions, and how different gaming communities express those reputations through online discussions. I hypothesize that editions with controversial reputations can maintain significant cultural attention even when the opinions expressed about them are largely negative.
+
+To investigate this, I created a custom dataset containing Reddit comments discussing Dungeons & Dragons 4th Edition and Pathfinder's 1st and 2nd editions. I also examined an existing dataset containing one million Reddit comments from 40 different subreddits to better understand how large-scale Reddit data is collected and represented. By comparing these datasets, I hoped to explore the difference between measuring general platform activity and examining the cultural attention surrounding controversial subjects.
 
 ## Creating the Custom Dataset
 
+The cultural material I selected consisted of Reddit comments from discussions about Dungeons & Dragons 4th Edition and Pathfinder. I chose these discussions because they included direct comparisons between editions and explanations of why players preferred certain mechanics or disliked particular design decisions. The D&D discussion focused on why 4th Edition received criticism, while the Pathfinder discussion included comparisons of different Pathfinder editions and their approaches to character creation, combat, balance, and customization.
 
+I collected the comments from the discussions and organized them into a single CSV file. The combined dataset contains 54 comments: 31 associated with the D&D discussion and 23 associated with the Pathfinder discussion. Each comment became an individual record, allowing the comments to be sorted, categorized, and examined through computational methods. Combining the two communities into one file also made it easier to compare their discussions without maintaining separate datasets.
 
-<!--
-Explain:
-- what cultural materials you selected and where they came from;
-- how those materials became a working representation;
-- how that representation became structured records;
-- what your fields, categories, values, and identifiers mean;
-- what you included or excluded and which choices required interpretation;
-- how computation helped you collect, structure, or check the data.
-- how your process changed over time and any pivots you made in response to challenges or discoveries.
+The dataset contains several fields that describe both the original comments and my interpretations of them. Fields such as subreddit, post_id, comment_text, and source_url preserve information about where the material originated. Other fields, including sentiment, sentiment_confidence, and themes, were added to make the comments easier to analyze. For example, sentiment describes the general attitude expressed toward an edition or topic, while themes identify subjects such as combat, complexity, customization, balance, and roleplaying. Each comment also receives an individual identifier so that it can be referenced without relying on its position in the CSV.
 
-Link to the complete dataset, documentation, notebook, and supporting code in your group's GitHub repository. You are welcome to use supporting visualizations or tables or code excerpts to illustrate your process, but do not include the complete dataset or code in the essay. You may also reuse some of the documentation you produced for Milestone 2.
--->
+Some of these categories required interpretation rather than simply copying information from Reddit. A comment could praise an edition's combat system while criticizing its complexity, making it difficult to assign one overall sentiment. Similarly, a comment might discuss both class design and character customization. These decisions demonstrate that turning cultural material into structured data involves more than collecting text. Researchers must decide which distinctions matter and how complicated opinions should be represented.
+
+My process also changed as I worked with the data. Initially, I focused on collecting comments from the D&D discussion, but I expanded the project to include Pathfinder so that I could compare conversations across communities. I also had to combine the two collections into one standardized CSV and resolve inconsistencies in the number of comments recorded during earlier versions. This made checking identifiers, row counts, and duplicate entries an important part of preparing the final dataset.
+
+The resulting dataset provides a structured representation of these conversations, but it is not a complete representation of either community. It captures selected comments from particular discussions rather than every opinion expressed about these games. The complete dataset, data dictionary, and supporting code are available through the group repository listed in the reproducibility section.
 
 ## Auditing Existing Culture as Data
 
-<!--
-Identify who created or maintains the existing data, why it was created, and what sources it represents. Explain your audit question, computational method, evidence, and findings. Discuss provenance, categories, omissions, distortions,
-access conditions, or other relevant limitations.
--->
+To audit my own collection, I selected an existing Reddit dataset titled 1 Million Reddit Comments from 40 Subreddits, published on Kaggle by Samuel Magnan. The dataset was created as a smaller, more manageable selection from a larger collection of Reddit comments gathered through Pushshift. According to its documentation, the original source contained Reddit comments from May 2019 and was approximately 157 GB uncompressed. Magnan selected the first 25,000 comments from each of the 40 most frequented subreddits, producing a dataset with one million comments. The creator also excluded removed comments, comments from deleted accounts, and comments containing fewer than four tokens before converting the data from JSON into CSV format (Magnan).
+
+My audit question was: How do the creator's sampling and filtering decisions influence which Reddit conversations are represented in the dataset? To investigate this, I examined the CSV using Python and pandas, focusing on its fields, subreddit distribution, comment scores, controversiality values, and comment lengths. I also used visualizations to make patterns in the data easier to identify.
+
+The existing dataset contains four fields: subreddit, body, controversiality, and score. These fields provide the community where a comment originated, its text, Reddit's controversiality value, and its score. Compared with my own dataset, it contains fewer interpretive categories. It does not include manually assigned sentiment or thematic labels, edition focus, or a direct explanation of the subject of each comment. However, its much larger sample makes it useful for examining broad patterns across Reddit communities.
+
+One of the most important findings from the audit was that every subreddit contained exactly 25,000 comments. This creates a balanced sample in which each community has the same number of records. That decision makes comparisons between subreddits easier, but it also creates a limitation. The number of comments in each group does not represent the actual amount of activity in each subreddit. A smaller community and a much larger community receive equal representation in the dataset. Therefore, the dataset is useful for comparing selected comments across communities, but it cannot be used to determine which communities produce the most Reddit activity.
+
+The audit also showed that approximately 3% of the comments had a controversiality value of 1. Additionally, the comment scores included both positive and negative values, with many comments receiving a score of zero. These fields provide information about how comments were received on Reddit, but they do not directly measure the quality or accuracy of the opinions expressed. A highly scored comment is not necessarily representative of its community, just as a controversiality value does not explain why users disagreed with it.
+
+Another important decision was the removal of comments that were brief and unimportant additions to the overall topic. While this may improve the usefulness of the dataset for certain language-processing tasks, it also removes brief responses that can be meaningful in online conversations. Short comments such as agreement, disagreement, or brief reactions can contribute to the social dynamics of a discussion. Removing them changes the type of communication that researchers are able to examine.
+
+Overall, the audit demonstrates that the existing dataset is not simply a neutral collection of Reddit comments. Its sampling, filtering, and formatting decisions determine which conversations remain available for analysis. The dataset is useful for large-scale comparisons, but its structure also limits the kinds of questions that can be answered.
 
 ## What the Datasets Reveal Together
 
-<!--
-Synthesize rather than repeat the preceding sections. How did creating your own data change how you evaluated existing data? How did the audit change your own categories, documentation, or analysis? Explain whether the datasets can be meaningfully compared or joined and what their relationship reveals.
--->
+Comparing the two datasets demonstrates how different research goals produce different representations of online culture. The existing Reddit dataset provides a broad selection of comments across 40 communities, while my custom dataset focuses on two tabletop gaming communities and a specific subject: disagreements about game editions.
 
+The larger dataset prioritizes the number and distribution of comments. Its equal-sized subreddit samples make it possible to compare communities using a consistent number of records. My dataset instead prioritizes context and interpretation. By adding edition focus, sentiment, and themes, I can examine not only what players say but also what aspects of game design they discuss.
+
+Creating my own dataset changed how I evaluated the existing one because I became more aware of the decisions involved in turning comments into records. For example, I had to decide how to classify comments that expressed mixed opinions or discussed multiple subjects. This made me recognize that the existing dataset's simpler structure was also the result of deliberate choices. Its lack of sentiment and theme categories does not mean those concepts are absent from the comments; it means the creator did not include them as structured fields.
+
+The audit also helped me recognize the limitations of my own collection. My 54 comments provide more context about tabletop gaming discussions, but they cannot represent the opinions of all D&D or Pathfinder players. The larger dataset has broader coverage but does not provide the same level of topic-specific interpretation. Neither dataset is automatically better. They are designed to answer different questions.
+
+Although both datasets originate from Reddit, joining them would not be especially useful for my research question. Their collection periods, sampling methods, and fields differ, and the larger dataset does not provide the same edition-specific information as my custom collection. Their strongest connection is therefore comparative rather than numerical. Together, they demonstrate how different methods of collecting and organizing cultural material shape what researchers can discover.
 
 ## Limits, Ethics, and Uncertainty
 
-<!-- Explain what remains absent, ambiguous, uncertain, inaccessible, or unresolved. Discuss ethical issues, consequential classification choices, revisions, failed methods, and any use of AI or other computational tools. State how those tools were checked, accepted, rejected, or revised.
--->
+There are several limitations to consider when interpreting my findings. First, the custom dataset contains only 54 comments from two discussions. These comments provide examples of how players discuss editions, but they cannot establish the overall opinions of either subreddit. Additionally, the discussions were selected because they addressed edition criticism and comparison. This means the dataset is not a random sample of all conversations about D&D or Pathfinder.
+
+The phrase "least popular edition" also requires caution. The existence of a discussion about why an edition is disliked does not prove that it is objectively the least popular edition. My data examines criticism and debate rather than measuring the popularity of every edition. A larger and more representative collection would be needed to make stronger claims about overall popularity.
+
+Sentiment and theme annotations also involve subjective decisions. A comment may contain both positive and negative opinions, and different researchers might classify the same comment differently. Sentiment confidence and annotation notes help document these decisions, but they do not eliminate interpretation. Future versions of the dataset could improve reliability by having multiple people annotate a sample of comments and compare their results.
+
+Ethical considerations are also important when working with public Reddit content. Public availability does not automatically mean that every use of a comment is harmless. Gliniecka (2023) argues that Reddit research should consider the context of the platform, the perspectives of its users, and the specific goals of the research. For my project, this means focusing on patterns in discussions rather than identifying individual users. Usernames and other identifying details are not necessary for answering my research question.
+
+Computational tools also influenced the project. I used Python and pandas to organize and examine the datasets, while visualization tools helped communicate patterns in the larger collection. I also used AI assistance while developing code, organizing categories, and drafting parts of the project. These tools were useful, but their output should not automatically be treated as accurate. In particular, sentiment and theme annotations require review because automated or AI-assisted interpretations can misunderstand context, sarcasm, and mixed opinions. The original comment text remains important for checking these classifications.
 
 ## Conclusion
 
-<!--
-Return to the central question and explain the essay's most important finding. What should readers understand differently about this cultural material after seeing how it became data?
--->
+This project demonstrates that studying online communities and popularity involves more than collecting large amounts of text. The decisions researchers make about sampling, filtering, categorizing, and interpreting comments influence the cultural patterns that become visible in a dataset. My custom dataset allowed me to examine how D&D and Pathfinder players discuss edition design, while the existing Reddit dataset showed how a much larger collection can be structured for broad comparisons.
+
+The most important finding is that neither dataset provides a complete or neutral representation of Reddit culture. The larger dataset offers scale but makes trade-offs through its sampling and filtering choices. My smaller dataset offers greater topic-specific context but is limited in scope and relies on interpretive annotations. Understanding these differences is essential when using computational methods to study online discussions. Ultimately, the way cultural material becomes data shapes not only what researchers can measure, but also what they are able to understand.
 
 ## Reproducibility and Reuse
 
