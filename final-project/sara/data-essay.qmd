@@ -83,13 +83,14 @@ The labels I recorded that TikTok uses for videos are below. I recorded instance
 | `no`  | Not tagged AI on TikTok |
 | `tiktok-labeled`  | Tiktok labeled it "Contains AI-generated media" |
 | `creator-labeled`  | TikTok labeled it "Creator labeled as AI-generated" |
+| `n/a`  | Link was not reachable |
 
 Examples in videos from the dataset:
 
 ::: {layout-ncol=2}
-![TikTok-labeled example](final-project/sara/images/tiktok-videos/creator_labeled_ai.png)
+![TikTok-labeled example](images/tiktok-videos/creator_labeled_ai.png)
 
-![Creator-labeled example](final-project/sara/images/tiktok-videos/tiktok_labeled.png)
+![Creator-labeled example](images/tiktok-videos/tiktok_labeled.png)
 :::
 
 The labels I created for tagging videos by hand are below. Since there were videos that used real songs, I added specific tags for visuals, fully generated visuals, or other items such as songs. 
