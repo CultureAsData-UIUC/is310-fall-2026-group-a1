@@ -76,12 +76,12 @@ After some investigation, I discovered the audio in the background is actually a
 
 I tagged videos by watching and listening for unnatural voice-overs, logical errors in the video (unrealistic physics, duplication of objects, visual errors, etc), and by checking whether TikTok's own AI-generated label or the creator's description disclosed AI use.  This method can only detect AI use that is visible or audible, and not, for example, AI-written scripts. A video could have more than one tag. Hand-labeling a sample of TikToks follows an approach used by McNulty (2023).
 
-The labels I recorded that TikTok uses for videos are below. I recorded instances of these tags in the 'is_tagged_ai' column.
+The labels I recorded that TikTok uses for videos are below. I recorded instances of these tags in the 'is_tagged_ai' column. I did not encounter any videos with more than one label.
 
 | Tag | Definition |
 | -------- | -------- |
 | `no`  | Not tagged AI on TikTok |
-| `tiktok-labeled`  | Tiktok labeled it "Contains AI-generated media" |
+| `tiktok-labeled`  | TikTok labeled it "Contains AI-generated media" |
 | `creator-labeled`  | TikTok labeled it "Creator labeled as AI-generated" |
 | `n/a`  | Link was not reachable |
 
@@ -91,6 +91,8 @@ Examples in videos from the dataset:
 ![TikTok-labeled example](images/tiktok-videos/creator_labeled_ai.png)
 
 ![Creator-labeled example](images/tiktok-videos/tiktok_labeled.png)
+
+The two kinds of AI label TikTok displays
 :::
 
 The labels I created for tagging videos by hand are below. Since there were videos that used real songs, I added specific tags for visuals, fully generated visuals, or other items such as songs. 
@@ -131,7 +133,12 @@ Once I had audited videos with AI tags, I wanted to view what the general make-u
 
 ![AI presence in the dataset](images/ai_tag_count.png){fig-align="center" width="80%"}
 
-In the chart above, the 35% value is calculated by taking the total count of videos in the database and subtracting the count of no_ai tags, and dividing by the count of videos. 
+In the chart above, the 35% value is calculated by taking the total count of videos in the database and subtracting the count of no_ai tags, and dividing by the count of videos.
+
+When I compared my tags against TikTok's official tags, we see that the majority (65%) of videos I found to be AI-generated in some way were not disclosed by either the creator or the platform.
+
+![Undisclosed AI presence in the dataset](images/undisclosed_ai_findings.png){fig-align="center" width="80%"}
+
 
 3. Can we determine meaningful relationships between video performance and  AI-generated influence?
 
