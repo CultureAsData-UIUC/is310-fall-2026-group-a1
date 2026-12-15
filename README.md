@@ -84,3 +84,9 @@ The current dataset contains **54 comments**, consisting of 31 comments from a D
 Link to file: [Initial Dataset](initial-custom-dataset-and-audit-plan/aidan)
 
 ---
+
+## License
+
+This dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+[![CC BY 4.0](https://licensebuttons.net/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/)
