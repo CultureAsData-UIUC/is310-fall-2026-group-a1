@@ -24,8 +24,8 @@ With so many users and with features to track video engagement such as comments,
 My research questions for this project became:
 
 1. What content is served to new users?
-2. What is the prevalence of AI-generation in videos, and how does that affect popularity?
-3. Can we determine meaningful relationships between video topics and AI-generated influence?
+2. What is the prevalence of AI-generation in videos?
+3. Can we determine meaningful relationships between video performance and  AI-generated influence?
 
 ## Creating the Custom Dataset
 
@@ -35,7 +35,7 @@ Pausing on a video, even if I left the tab, would likely bias the algorithm. So 
 
 To collect data without scrolling, I used Playwright with Chromium to open a guest instance of the Tiktok Explore page. Once the instance of Chromium was launched, I had the scraper capture page responses sent as the page loaded in, then closed the instance of Chromium. Each pass of the tool typically yielded around 25-35 video links which I could then pursue and scrape for statistics. 
 
-My full method for this data collection, including known limitations and disclaimers is outlined in my [collecting.ipynb file](notebooks/collecting.ipynb). In the data folder of this project, the raw data from these passes is listed as "[public_1_raw_explore_videos.csv](data/public_1_raw_explore_videos.csv)".
+My full method for this data collection, including known limitations and disclaimers is outlined in my [1_collecting.ipynb file](notebooks/1_collecting.ipynb). In the data folder of this project, the raw data from these passes is listed as "[public_1_raw_explore_videos.csv](data/public_1_raw_explore_videos.csv)".
 
 The fields for the data that was created from this step are here:
 
@@ -78,15 +78,49 @@ The labels I created for tagging videos are as follows:
 | `partial_visuals`  | Some, but not all of the visuals in the video are generated using AI |
 | `fully_generated`  | Video is an uncut clip fully generated using AI |
 
-The final result with code linked to steps can be found in [auditing.ipynb file](notebooks/collecting.ipynb). The data created from this process is stored in "[public_4_hand_audited.csv](data/public_4_hand_audited.csv)".
+The final result with code linked to steps can be found in [2_auditing.ipynb file](notebooks/2_auditing.ipynb). The data created from this process is stored in "[public_4_hand_audited.csv](data/public_4_hand_audited.csv)".
 
 ## What the Datasets Reveal Together
 
-Once I had collected and audited all my data, my next step was to investigate our research questions from the introduction.
+Once I had collected and audited all my data, my next step was to investigate our research questions from the introduction. Using the data collected from our previous methods, I created a new file called [3_visualizations.ipynb](notebooks/3_visualizations.ipynb), which has my code for creating charts using matplotlib.
 
-1. 
+1. What content is served to new users?
 
+To determine what kind of content was served, I relied on user's own methods for tagging their videos, using the hashtags from each video. Any video without hashtags is not included in this part of research.
 
+I created a wordcloud displaying hashtag use across video descriptions.
+
+![Wordcloud of video hashtags](images/hashtag-cloud.png){fig-align="center" width="80%"}
+
+From this chart, we can see that 'fyp' is by far the most popular tag from our data, with 28 uses (25% of all videos in the dataset). This is interesting, because it could suggest two things. One possibility is that videos with this tag are selected by TikTok for display on their Explore page. The other possibility is that adding this tag makes videos perform well on the algorithm, causing them to also appear on the Explore page. 
+
+Tags such as viral, viral video, for you also support these two possiblities. Alongside those tags, we can also see that some popular topics include dance and funny. 
+
+To sum up the findings for this question, it appears that videos tagged for a general audience and algorithmic appeal tend to make it onto the for you page frequently.
+
+2. What is the prevalence of AI-generation in videos?
+
+Once I had audited videos with AI tags, I wanted to view what the general make-up of the database contained when it came to AI presence. To do this, I visualized the dataset using a stacked bar chart comparing the 'no_ai' tag against the other tags. For videos with multiple ai-related tags, each tag is counted seperately. 
+
+![AI presence in the dataset](images/ai_tag_count.png){fig-align="center" width="80%"}
+
+In the chart above, the 35% value is calculated by taking the total count of videos in the database and subtracting the count of no_ai tags, and dividing by the count of videos. 
+
+3. Can we determine meaningful relationships between video performance and  AI-generated influence?
+
+To answer this question, I created scatterplots of each video's performance metrics (likes, saves, shares, comments) against views. I chose views as the metric for comparison, because all interactions required the video be viewed first for them to occur. 
+
+![Plotted metrics vs. views](images/metric_scatterplots.png){fig-align="center" width="80%"}
+
+This chart revealed some interesting relationships. For each line, I calculated and included the correlation coefficient. In this chart, we can see the presence of some outliers, such as in the shares vs. views chart, where 3 ai videos hover above the rest of the points.
+
+To determine a more accurate relationship between the performance of AI and non-AI videos, I then redrew these charts, removing the top 5% of values.
+
+![Plotted metrics vs. views (top 5% values removed)](images/metric_scatterplots_adjusted.png){fig-align="center" width="80%"}
+
+After performing this adjustment, the lines of best fit are a lot closer than before. The only line that shows a visible difference is the shares vs. views line, displaying the trend that share counts are higher among videos created using AI. However, the correlation measures for these liens are below 70%, making it hard to say with certainty that such a relationship means anything. 
+
+Ultimately, I was unable to conclude any meaningful relationships between videos created with AI, and non-AI videos with any degree of certainty. 
 
 
 ## Limits, Ethics, and Uncertainty
@@ -99,13 +133,25 @@ TikTok is able to track location for PC users. In this way, my use of a guest ac
 
 Since all of the data is public on TikTok it is technically ok to collect. However, I am uncomfortable linking directly to certain videos out of this set, and future researchers might as well. In my data, I include a step in my audit file where I strip video ids and author data to anonymize creater/videos in the data. However, researchers who build on this work should make their own decision about that tradeoff, and should check creators' profiles and the sensitivity of the content before sharing anything.
 
+For the videos that I do display here, I am confident that they were created using AI, and so downloading them and sharing their contents should not affect real people.
+
 #### Uncertainty
 
-TikTok is secretive about some things regarding it's data. 
+TikTok is secretive about some things regarding it's data, especially when it comes to their algorithm. Additionally, millions of videos are uploaded to the platform daily, making my sample of 112 videos potentially insignificant.
 
+Some videos were not accessible through their id links. For those videos, I marked them with n/a for ai_generated column.
 
+Perhaps most significantly, AI determinations were done by me and a group of friends. With our human perception of videos, it is possible that videos containing AI usage escaped our notice. To give an example, there was one video uploaded that I initially determined as being non-AI, with some degree of suspicion, which is what led to me showing it to someone else midway through the project. 
+
+[video]
+
+When I showed it to this person, they identified a moment in the video where one bunny splits into two, meaning that the video was generated using some type of visual AI. 
+
+[evidence photos]
 
 ## Conclusion
+
+In conclusion, AI presence on the platform is presumably growing ever since it's advent, and it's presence has become increasingly hard to determine. While I was unable to determine a meaningful relationship between a video becing created using AI and it's performance, I have determiend that there are definetly AI videos on the platform that are not disclosed, and may continue to confuse viewers.
 
 
 
