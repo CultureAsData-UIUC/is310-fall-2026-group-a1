@@ -23,9 +23,9 @@ With so many users and with features to track video engagement such as comments,
 
 My research questions for this project became:
 
-- What content is served to new users?
-- What is the prevalence of AI-generation in videos, and how does that affect popularity?
-- Can we determine meaningful relationships between video topics and AI-generated influence?
+1. What content is served to new users?
+2. What is the prevalence of AI-generation in videos, and how does that affect popularity?
+3. Can we determine meaningful relationships between video topics and AI-generated influence?
 
 ## Creating the Custom Dataset
 
@@ -84,11 +84,30 @@ The final result with code linked to steps can be found in [auditing.ipynb file]
 
 Once I had collected and audited all my data, my next step was to investigate our research questions from the introduction.
 
+1. 
+
+
 
 
 ## Limits, Ethics, and Uncertainty
 
+#### Limits
+
+TikTok is able to track location for PC users. In this way, my use of a guest account is limited, as all of my data will likely be colored at least slightly by my location. I also know that TikTok experiments in other countries when it comes to algorithm use, so I can only really say the data is accurate for someone living in the midwest region of the United States. 
+
+#### Ethics
+
+Since all of the data is public on TikTok it is technically ok to collect. However, I am uncomfortable linking directly to certain videos out of this set, and future researchers might as well. In my data, I include a step in my audit file where I strip video ids and author data to anonymize creater/videos in the data. However, researchers who build on this work should make their own decision about that tradeoff, and should check creators' profiles and the sensitivity of the content before sharing anything.
+
+#### Uncertainty
+
+TikTok is secretive about some things regarding it's data. 
+
+
+
 ## Conclusion
+
+
 
 
 ## Reproducibility and Reuse
