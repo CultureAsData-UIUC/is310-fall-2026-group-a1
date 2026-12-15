@@ -10,6 +10,7 @@ Here are the stages of this project.
 
 - [Planning Document](/planning-document/planning-doc.md)
 - [Initial Dataset & Audit Plan](initial-custom-dataset-and-audit-plan/groupplan.md)
+- [Group Presentation](final-project/group-presentation.pdf)
 - [Final Project](final-project/group-principles.md)
 
 *other-stuff is other projects from the course of this semester - unrelated to this project*
