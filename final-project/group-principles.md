@@ -54,6 +54,7 @@ Metrics such as streams and engagement don’t always distinguish between positi
 2. Aidan - The Dungeons and Dragons community’s viewpoint on their most infamous edition of their beloved game is that of a negative mark on an otherwise loved game by the majority of the community. \
 While this community has a variety of an opinion as to what could be the best edition, they are very clear on what is the worst edition. \
 The Pathfinder community has a viewpoint that is more about constructive criticism than simply complaining about the edition and its flaws.
+Supporting Evidence: [Data Essay](aidan/data-essay.qmd), [Dataset](aidan/data/mixed_comments_annotated.csv).
 
 **Recommended practices:**
  - Decide if infamy is relevant for data collection.
@@ -74,6 +75,7 @@ The Pathfinder community has a viewpoint that is more about constructive critici
 **Evidence:**
 1. Aidan - My initial interest in Table Top Roleplaying Games as research came from an interest in the quantitative sales data of different games. This interest became impossible to do further research when it became clear that these companies have no interest in publicly sharing their sales data for people like me to compare against others in their same industry. \
 I had to pivot to researching the qualitative data concerning how people in different game’s communities felt about their respective systems. This finally led me to study infamy in different TTRPGs instead of quantitative popularity in these games.
+Supporting Evidence: [Data Essay](aidan/data-essay.qmd).
 2. Sara - AI is a tool that has been utilized to create videos across TikTok. While TikTok appears to have an integrated system for tagging AI videos, this content is not always tagged properly, especially for edited videos. Here we can explore how AI presence can affect video popularity.
 3. Jack - Of 60 audio dramas analyzed from Pocket Casts, only 3 had a tag other than Fiction, regardless of genre.  \
 In order to get more accurate data, I had to manually analyze the summaries, looking for common genre names or synonyms (ex: ‘eldritch’ and ‘terror’ were both counted as Horror).  However, this is imperfect, as not every genre is explicitly defined, or may be inaccurately assigned. \
@@ -97,6 +99,8 @@ This causes challenges in discerning and inferring about trends in popularity of
 
 **Evidence:**
 1. Aashi - For my movie dataset, I chose to only keep movies that had at least 25 Letterboxd ratings so that the average ratings were not coming from just a few users. However, through my audit I found that the 917 movies that were removed had lower average critic and audience scores than the movies that were kept. This could have introduced bias towards movies with more positive reception. [Audit Notebook](aashi/notebooks/audit.ipynb)
+2. Aidan - For my Reddit comment dataset, I chose not to include comments that were any deeper than two comment levels down for the D&D thread. This was to attempt to keep the scope of opinions relatively stable and to make sure that I wasn't studying too many people's take on other opinions, but instead how they felt on the editions themselves. The decision to do this could have made certain takes seem for universal and included bias into how this game is percieved by the audience.
+Supporting Evidence: [Dataset](aidan/data/mixed_comments_annotated.csv).
 
 **Recommended practices:**
 - Document how the data was processed and why.
@@ -136,7 +140,7 @@ All five group members contributed to the discussions that helped us develop our
 
 - Sara Johnson - Created and updated the collective principles document and worked on the group README, repository organization, and licensing.
 - Aashi Agarwal - Contributed to Principle 1, drafted Principle 4, expanded the purpose and scope, added supporting evidence and shared resources, updated the group README, and drafted the group work log.
-- Aidan Lueken - Contributed evidence and discussion relating to infamy vs. enjoyment and barriers to accessing data.
+- Aidan Lueken - Contributed evidence and discussion relating to infamy vs. enjoyment, barriers to accessing data, and consider how data processing affects the representation of popularity.
 - Aadam Pinnow - Contributed evidence relating to the definition of popularity and infamy vs. enjoyment through his research on music popularity.
 - Jack Miller - Contributed evidence relating to barriers to accessing data through his research on audio dramas and updated the collective principles document.
 
