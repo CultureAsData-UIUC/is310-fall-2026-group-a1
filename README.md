@@ -17,6 +17,19 @@ Here are the stages of this project.
 
 ---
 
+## Collective Principles
+
+Through our individual projects, we developed four principles for working with popularity data:
+
+- **Popularity is subjective:** Different definitions of popularity can affect what data is collected and whose opinions are represented.
+- **Infamy vs. enjoyment:** High engagement does not necessarily mean that something is well received.
+- **Barriers to accessing data:** Limited access to data can affect how popularity is measured.
+- **Data processing:** Decisions made while processing data can affect the representation of popularity.
+
+Read our [Collective Principles](final-project/group-principles.md) for more details, evidence, recommended practices, and limitations.
+
+---
+
 ## Project Datasets
 
 ### Tiktok Explore Page - Dataset
