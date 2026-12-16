@@ -19,9 +19,6 @@ These principles are intended for students and researchers working with cultural
 To develop these principles, we started with each group member going one by one sharing their topic; why they chose it, their process collecting data, and what they've found so far.  As each person shared, common themes and experiences started popping up.  From there, we delved into those commonalities to see what we all felt was of relevance to more than just our specific experiences.  
 
 Of note is the fact that not everyone's project 100% reflects these principles.  For example, not everyone was looking at audience enjoyment, and so not everyone needed to consider Principle 2: Infamy vs Enjoyment.  However, despite this lack of complete uniformity, we do still agree that all of these are important core ideas to consider when approaching projects, questions, and research that has to do with popularity.
-<!--
-Aim for approximately four to six substantive principles. Add or remove the repeated sections below as needed. Give each principle an action-oriented title that communicates useful guidance rather than naming a broad topic.
--->
 
 ## Principle 1: Popularity is subjective - How does the definition of popularity drive data collection?
 
