@@ -32,6 +32,7 @@ Aim for approximately four to six substantive principles. Add or remove the repe
 
 **Evidence:** 
 1. Aashi - movie reception across Rotten Tomatoes critics, Rotten Tomatoes audiences, and Letterboxd users. Angel has fallen has a 93% audience score but a 38% critic score. Captain Marvel has a 79% critic score and 45% audience score. This shows how using opinions from different populations can produce a completely different representation of movie reception. Angel has fallen has a 93% audience approval and only 535 ratings in Letterboxd dataset, and Midsommar has 63% audience approval but has 4744 ratings. So if popularity is defined as positive reception or engagement can also show how some movies may seem more popular.
+Supporting evidence: [Data Essay](aashi/data-essay.qmd), [Dataset](aashi/data/movie_reception_final.csv), and [Audit Notebook](aashi/notebooks/audit.ipynb).
 2. Aadam - Due to the rise in streaming and music algorithms, music popularity has become a lot more segmented within communities. Certain songs can become cultural phenomenons in some circles and be completely unknown by the general public. The current #1 song on the Billboard Hot 100, Choosin’ Texas, has broken the record for the most amount of weeks at #1, yet a significant number of people haven’t heard it due to the nature of country music being its own closed off ecosystem.
 
 **Recommended practices:**
