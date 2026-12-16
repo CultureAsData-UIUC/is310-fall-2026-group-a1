@@ -112,7 +112,24 @@ This causes challenges in discerning and inferring about trends in popularity of
 
 ## Shared Resources
 
-List the scholarship, datasets, archives, platforms, APIs, collections, and tools that most directly informed the principles. For each resource, include a link or citation and a short note about its value and any access or reuse restrictions.
+#### Datasets and Platforms
+
+- [Rotten Tomatoes Ratings](https://data.mendeley.com/datasets/kbpvrwfp5z/1) - Used to compare critic and audience reception. Licensed under CC BY 4.0.
+- [Letterboxd Ratings](https://huggingface.co/datasets/titouann/letterboxd-10m-movies-ratings-2025) - Used to compare movie reception across platforms. Licensed under CC BY-NC-SA 4.0.
+- [Rotten Tomatoes Critic Reviews](https://huggingface.co/datasets/haoxianc/andrezaza_clapper-massive-rotten-tomatoes-movies-and-reviews) - Used to get context that numerical ratings alone may not show. Licensed under CC0 1.0, but individual review texts may still be copyrighted.
+
+#### Scholarship
+
+- [Bondi et al. (2025)](https://doi.org/10.1287/mnsc.2022.03281) - Helped explain how differences in user populations can affect ratings.
+- [Baugher and Ramos (2017)](https://digitalcommons.kennesaw.edu/amj/vol5/iss3/9/) - Looked at differences in movie ratings across platforms.
+- [Bowker and Star (1999)](https://mitpress.mit.edu/9780262024617/sorting-things-out/) - Helped explain how categorization can affect what information is represented.
+
+#### Tools
+
+- Python and pandas - Used for cleaning, processing, and analyzing data.
+- Jupyter Notebook - Used to document computational work and audit datasets.
+- Matplotlib - Used to visualize findings.
+- GitHub - Used to share and document our projects.
 
 ---
 
