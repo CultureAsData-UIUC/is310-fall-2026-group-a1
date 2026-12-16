@@ -36,14 +36,14 @@ Supporting evidence: [Data Essay](aashi/data-essay.qmd), [Dataset](aashi/data/mo
 2. Aadam - Due to the rise in streaming and music algorithms, music popularity has become a lot more segmented within communities. Certain songs can become cultural phenomenons in some circles and be completely unknown by the general public. The current #1 song on the Billboard Hot 100, Choosin’ Texas, has broken the record for the most amount of weeks at #1, yet a significant number of people haven’t heard it due to the nature of country music being its own closed off ecosystem.
 
 **Recommended practices:**
-- Clearly define popularity before collection data.
+- Clearly define popularity before collecting data.
 - Identify whose perspective the data represents.
 - Consider multiple measures of popularity rather than a single metric.
 - Document why particular platforms and metrics were selected.
 
 **Limits or disagreements:** 
 - Different platforms and metrics are not always directly comparable.
-- Data availability may restrict hop popularity can be measured.
+- Data availability may restrict how popularity can be measured.
 - A single metric can still be appropriate for a narrowly defined research question. 
 
 ## Principle 2: Infamy vs. Enjoyment in Determining Popularity
