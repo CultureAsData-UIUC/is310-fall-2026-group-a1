@@ -1,0 +1,132 @@
+---
+title: "Movie Popularity across Critics and Audiences"
+author: "Aashi Agarwal"
+date: "2026-12-15"
+group: "A1"
+format:
+  html:
+    toc: true
+    code-fold: true
+---
+
+## Introduction
+
+For my project I looked at how movie reception differs depending on who rates it. A movie that is received well by audiences may have a different reception from critics or audiences on other platforms.
+
+My research question was - how does movie reception differ across critics and audiences, and across different platforms(Rotten Tomatoes and Letterboxd)?
+
+I created a dataset of 60 movies with ratings from both platforms, and annotations of critic reviews. While making this dataset, I wanted to understand how different ways of collecting, measuring, and categorizing cultural data affect what we understand as popularity.
+
+## Custom Dataset Creation
+
+For my custom dataset I combined movie ratings from rotten tomatoes and letterboxd, with annotations of critic reviews. I wanted numerical data to compare reception and written observations to get context on critic opinions.
+
+The critic and audience scores on rotten tomatoes are percentages of positive responses, whereas for letterboxd I calculated an average of individual star ratings. Because of this I compared movie rankings rather than directly subtracting ratings.
+
+I categorized movies based on audience minus critic scores - audience favored (>= 15), critic favored(<=-15), or similar reception(-14 to 14). I chose to have 20 movies from each category to compare the different types of reception.
+
+I annotated the longest qualifying critic review per movie(at least 100 characters and review URL present) since numerical scores don’t give context on why someone liked/disliked a movie.
+
+The final dataset has 60 movies and 21 columns, with review information for 54 of the movies. My README includes the creation process, data dictionary, sources, and reproduction instructions.
+
+## Audit of Existing Data
+
+I audited all 3 original datasets rather than just the final 60 movies. Using python and pandas, I looked at structure, missing values, duplicates, rating distributions, and coverage to understand what movies were being excluded and how cleaning decisions affected the final dataset.
+
+### Data Sources and Coverage
+
+The rotten tomatoes ratings dataset was published by Tiago Rocha in september 2024, the letterboxd ratings dataset was published by Titouan Mokrani in december 2025, and the rotten tomatoes critic reviews dataset was originally published by Andrea Villa using data collected in April 2023. None represent all the data available on the platforms.
+
+The original rotten tomatoes ratings dataset had 12413 movie records, with 1133 exact duplicates, 3036 missing critic scores, 1587 missing audience scores, and 13 missing release dates. The release years in the dataset ranged from 1906 to 2024. This was also different from the intended coverage of the dataset which was 1970-2024.
+
+The Letterboxd dataset had 10462257 ratings from 6519 users across 281045 movies(no missing values or exact duplicates). However, ratings came from popular users rather than a random sample. Bondi et al. (2025) found that more experienced users usually gave stricter movie ratings than less experienced users. I do not know if this applies to my letterboxd dataset, but it shows how user selection could affect the average ratings and rankings.
+
+The rotten tomatoes critic reviews dataset had 1444963 review records across 69263 movie IDs. There were 12394 exact duplicates, 69225 missing review texts, 210925 missing review URLs, and 435218 missing original scores. I also found 71 reviews with dates before 1900 which makes me wonder about the accuracy of dates in the dataset.
+
+### Cleaning and Filtering
+
+Initially I had 10930 matched records(on title). Removing duplicates left 9910 records, removing repeated title keys left 8784 records, removing missing ratings left 6820, and requiring at least 25 Letterboxd ratings left 5903.
+
+I chose the 25 rating minimum so that averages were not from just a few users. However, the audit showed that the 917 excluded movies had average critic and audience scores of 49.21% and 56.83%, compared to 57.36% and 61.62% for movies kept. This was meant to improve reliability but could have introduced bias towards movies with more positive reception.
+
+Restricting release years to 2015-2024 left 1234 movies: 590 with similar reception, 338 audience favored, and 306 critic favored. I randomly picked 20 movies per category using random state of 42 to make results reproducible. I then manually replaced 3 incorrect matches. My sample compares categories rather than representing their actual distribution. I reproduced the same 60 letterboxd movie IDs through my audit.
+
+### Missing Data
+
+Missing critic scores varied by release year, from ~29% in 2015 to ~13% in 2023. In 2024, ~89% missed critic and audience scores, with only 9 records that year.
+
+![percentage of missing critic and audience scores by release year in the original rotten tomatoes ratings dataset.](images/missing-ratings.png){#fig-missing-ratings}
+
+This shows missing values and coverage limitations across years. For example, removing missing ratings reduced the number of matched movies from 2017 from 177 to 135, affecting representation of that year.
+
+I found qualifying reviews for 54 of 60 movies. All 5 from 2023 missed matching reviews, maybe because the review dataset was collected in April 2023. The other was Lady Bird(2017).
+
+I found no exact matches for these 6 movie IDs in the original reviews dataset, which reflects limitations of my dataset and matching method rather than an absence of critic reviews.
+
+The audit made me realize that missing data and filtering decisions are also important parts of understanding cultural data. The final dataset is not just a smaller version of the original datasets, since each decision I made affected what movies and opinions were represented in it.
+
+## Findings and Movie Comparisons
+
+One of the main things I wanted to look at was whether the reception of movies on letterboxd was more similar to the reception from critics or audiences on rotten tomatoes.
+
+![comparison of critic and audience scores for the 60 movies in my dataset. The diagonal line is where the critic and audience scores would be equal.](images/critic-audience.png){#fig-critic-audience}
+
+I used Spearman correlation to compare the rankings of the movies rather than directly comparing the ratings since they were calculated differently. The correlation between letterboxd ratings and critic scores was 0.817, compared to 0.543 between Letterboxd ratings and audience scores. The correlation between the rotten tomatoes critic and audience scores was 0.447.
+
+I found this interesting since I initially expected letterboxd ratings to be more similar to the rotten tomatoes audience scores since both were coming from audiences.
+
+![distribution of letterboxd ratings across the 3 reception categories.](images/letterboxd-boxplot.png){#fig-letterboxd-boxplot}
+
+The average letterboxd rating for critic favored movies was 3.07 compared to 2.07 for audience favored movies and 2.80 for movies with similar reception.
+
+One example was The Birthday Cake, which had a critic score of 22% and an audience score of 90%, but a Letterboxd rating of 2.18/5. It ranked 5th based on the rotten tomatoes audience scores but 42nd based on the letterboxd ratings in my sample. Something to note is that its letterboxd average was only based on 49 ratings.
+
+Another example was Midsommar, which had a critic score of 83%, an audience score of 63%, and a Letterboxd rating of 3.83/5. It ranked 31st based on audience scores but 3rd on Letterboxd, with 4744 ratings.
+
+Baugher and Ramos (2017) also found differences in movie ratings across platforms like Netflix and IMDb. This relates to my findings since even though two platforms are looking at audience reception, they are not necessarily representing the same opinions. However, since my sample was intentionally balanced across the reception categories, I cannot say that this pattern exists across all movies on these platforms.
+
+## Reflection on Annotations and Subjectivity
+
+Unlike numerical ratings I worked with using python, categorizing critic reviews was more subjective because it depended on my interpretation of the critic reviews.
+
+At first I had a category called themes which included very different topics like war, race, and grief. Bowker and Star (1999) discuss how the way information is categorized can bring attention to certain things while leaving out others. I noticed this with my own categories since grouping all these topics together meant losing some of the context behind the reviews.
+
+I also found that some reviews were easier to categorize than others. For example, my observation for Cosmic Sin mainly talked about Bruce Willis's performance, making acting a pretty straightforward category. However, for Game Night the observation talked about both good acting and issues with pacing, which made it harder to represent with just one category.
+
+![distribution of the main review categories for the 54 movies with review annotations.](images/review-themes.png){#fig-review-themes}
+
+To account for this I used AI to suggest specific subject topics, secondary themes, and confidence levels based on my original annotations, and then manually reviewed them. Confidence was based on how clearly an observation fit into its main category. High confidence meant one category clearly stood out, medium meant multiple fit but one seemed more fitting, and low meant it was hard to choose between categories. Out of 54 annotations, 22 had high confidence, 29 had medium confidence, and 3 had low confidence. This was interesting because more than half of the observations did not clearly fit into just one category.
+
+One thing I learned through this process was that even though I was turning the reviews into structured data, the subjectivity was still there. Someone else looking at the same reviews could come up with different categories or interpretations. These fields make subjectivity more visible rather than removing it. Also, one review may not represent all critics’ opinions of a movie.
+
+## Limits, Ethics, and Uncertainty
+
+I also used AI for coding explanations and debugging - especially with cleaning and merging datasets, calculating average ratings, and understanding some functions like sort_values, crosstab, .loc, and xticks that I had not used before. I also used AI for feedback on my documentation and essay, and incorporated some of its suggestions.
+
+## Conclusion
+
+Through this project I found that movie popularity can look very different across platforms and audiences. In my sample, letterboxd ratings were more similar to the rotten tomatoes critic scores than audience scores. I also learned how collecting, cleaning, and categorizing cultural data affects what a dataset represents, making it important to understand how data was created rather than just looking at final numbers.
+
+## Reproducibility and Reuse
+
+- Group repository - [Group A1](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a1)
+- Custom dataset - [movie_reception_final.csv](data/movie_reception_final.csv)
+- Notebook - [audit.ipynb](notebooks/audit.ipynb)
+- Code - [Python scripts](code/)
+- Documentation - [README](README.md)
+- License and reuse conditions - [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) for the final dataset. Reuse requires attribution, noncommercial use, and the same license for adaptations. Original review texts are not redistributed. See README for source-specific restrictions.
+- Suggested citation - Agarwal, A. (2026). *Movie Popularity across Critics and Audiences*. IS 310, University of Illinois Urbana-Champaign.
+
+## References
+
+Baugher, D., & Ramos, C. (2017). The cross-platform consistency of online user movie ratings. Atlantic Marketing Journal, 5(3). https://digitalcommons.kennesaw.edu/amj/vol5/iss3/9/
+
+Bondi, T., Rossi, M., & Stevens, R. L. (2025). The good, the bad and the picky: Consumer heterogeneity and the reversal of product ratings. Management Science, 71(8), 7200–7222. https://doi.org/10.1287/mnsc.2022.03281
+
+Bowker, G. C., & Star, S. L. (1999). Sorting things out: Classification and its consequences. MIT Press. https://mitpress.mit.edu/9780262024617/sorting-things-out/
+
+Mokrani, T. (2025). Letterboxd movie ratings 10M (popular users – Dec 2025) [Data set]. Hugging Face. https://huggingface.co/datasets/titouann/letterboxd-10m-movies-ratings-2025
+
+Rocha, T. (2024). Rotten Tomatoes movies (Version 1) [Data set]. Mendeley Data. https://doi.org/10.17632/kbpvrwfp5z.1
+
+Villa, A. (2023). Massive Rotten Tomatoes movies & reviews [Data set]. Kaggle. https://www.kaggle.com/datasets/andrezaza/clapper-massive-rotten-tomatoes-movies-and-reviews. Accessed through Hugging Face: https://huggingface.co/datasets/haoxianc/andrezaza_clapper-massive-rotten-tomatoes-movies-and-reviews

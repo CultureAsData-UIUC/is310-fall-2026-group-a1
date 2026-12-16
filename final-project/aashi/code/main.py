@@ -194,9 +194,9 @@ selected = selected[[
 ]]
 
 review_data = pd.merge(
-    movies[["title", "rt_id"]],
+    movies[["title", "rt_id", "review_id"]],
     selected,
-    left_on="rt_id",
+    left_on="review_id",
     right_on="id",
     how="left"
 )
