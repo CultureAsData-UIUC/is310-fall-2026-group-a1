@@ -90,27 +90,23 @@ This dataset was created by collecting Reddit comments discussing Dungeons & Dra
 
 The current dataset contains **54 comments**, consisting of 31 comments from a D&D 4e discussion and 23 comments from a Pathfinder discussion. Comments were collected from Reddit discussion threads and manually organized into a CSV file.
 
-| Text                 | Raw                    | Description of Field                                                       |
-| -------------------- | ---------------------- | -------------------------------------------------------------------------- |
-| Index                | `index`                | Sequential index assigned to each row of the dataset                       |
-| Comment ID           | `id`                   | Unique identifier assigned to each comment in the dataset                  |
-| Subreddit            | `subreddit`            | Reddit community where the discussion originated                           |
-| Post ID              | `post_id`              | Identifier of the original Reddit discussion                               |
-| Edition Focus        | `edition_focus`        | Tabletop RPG edition or comparison discussed by the comment                |
-| Comment Text         | `comment_text`         | Original Reddit comment text collected for analysis                        |
-| Sentiment            | `sentiment`            | Coded sentiment of the comment toward the edition or topic being discussed |
-| Sentiment Confidence | `sentiment_confidence` | Confidence level assigned to the sentiment annotation                      |
-| Themes               | `themes`               | Main topics or themes identified within the comment                        |
-| Annotation Note      | `annotation_note`      | Additional notes explaining or contextualizing the annotation              |
-| Source URL           | `source_url`           | URL of the Reddit discussion from which the comment was collected          |
-| Collection Method    | `collection_method`    | Method used to obtain the comment                                          |
-| Reddit Score         | `reddit_score`         | Reddit score associated with the comment, when available                   |
-| Reddit Author        | `reddit_author`        | Reddit username associated with the comment, when available                |
-| Reddit Timestamp     | `reddit_timestamp`     | Timestamp associated with the comment, when available                      |
-| Parent Comment ID    | `parent_comment_id`    | Identifier of the comment that the comment replies to, when available      |
-| Sentiment Annotator  | `sentiment_annotator`  | Person or process responsible for assigning sentiment                      |
+| Index | index | Sequential number assigned to each row in the dataset. |
+| ID | id | Unique identifier assigned to each comment. |
+| Subreddit | subreddit | Name of the Reddit community where the comment was posted. |
+| Post ID | post_id | Unique identifier for the Reddit post containing the discussion. |
+| Edition Focus | edition_focus | Identifies the tabletop RPG edition or editions discussed in the comment. |
+| Comment Text | comment_text | Original text of the Reddit comment. |
+| Sentiment | sentiment | Categorizes the overall attitude expressed toward the edition or topic. |
+| Sentiment Confidence | sentiment_confidence | Indicates the confidence level of the assigned sentiment classification. |
+| Themes | themes | Identifies the main subjects or topics discussed in the comment. |
+| Annotation Note | annotation_note | Provides additional context or reasoning behind the comment's annotations. |
+| Source URL | source_url | Link to the original Reddit discussion where the comment was collected. |
+| Collection Method | collection_method | Describes how the comment was obtained for the dataset. |
 
-Link to file: [Initial Dataset](initial-custom-dataset-and-audit-plan/aidan)
+- [Data Essay](final-project/aidan/data-essay.qmd)
+- [Final Dataset](final-project/aidan/data/mixed_comments_annotated.csv)
+- [Documentation](final-project/aidan/README.md)
+- [Audit Notebook](final-project/aidan/notebooks/reddit_dataset_audit.ipynb)
 
 ## Repository Organization
 
