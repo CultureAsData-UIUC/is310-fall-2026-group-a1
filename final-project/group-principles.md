@@ -131,8 +131,16 @@ This causes challenges in discerning and inferring about trends in popularity of
 - Matplotlib - Used to visualize findings.
 - GitHub - Used to share and document our projects.
 
----
+## Contributions
 
 ## Contributions
 
-Summarize who drafted, researched, reviewed, and revised each part of this document. Link to the group's finalized `group-work-log.md`, which should preserve the dated history of the project and clearly identify individual contributions and the group's division of labor.
+All five group members contributed to the discussions that helped us develop our collective principles. We shared findings and challenges from our individual projects and worked together to identify common themes.
+
+- Sara Johnson - Created and updated the collective principles document and worked on the group README, repository organization, and licensing.
+- Aashi Agarwal - Contributed to Principle 1, drafted Principle 4, expanded the purpose and scope, added supporting evidence and shared resources, updated the group README, and drafted the group work log.
+- Aidan Lueken - Contributed evidence and discussion relating to infamy vs. enjoyment and barriers to accessing data.
+- Aadam Pinnow - Contributed evidence relating to the definition of popularity and infamy vs. enjoyment through his research on music popularity.
+- Jack Miller - Contributed evidence relating to barriers to accessing data through his research on audio dramas and updated the collective principles document.
+
+More details about our individual contributions, group meetings, and division of labor can be found in our [Group Work Log](group-work-log.md).
