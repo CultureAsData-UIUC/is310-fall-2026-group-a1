@@ -133,8 +133,11 @@ Credit the individual project author and the original data sources, document any
 
 Unless otherwise specified, original materials in this repository are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Individual datasets may have different licensing and reuse conditions based on their original data sources. For example, Aashi's final movie reception dataset is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Individual datasets may have different licensing and reuse conditions based on their original data sources.
 
-Refer to each individual project's documentation for specific licensing and reuse conditions.
+Individual dataset licenses:
+- [Aashi's Movie Reception Dataset](final-project/aashi/README.md#data-access-and-reuse) - CC BY-NC-SA 4.0.
+
+Refer to the individual project documentation for specific licensing and reuse conditions.
 
 [![CC BY 4.0](https://licensebuttons.net/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/)
