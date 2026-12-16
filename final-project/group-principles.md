@@ -10,7 +10,9 @@
 
 These principles aim to address key considerations in gathering and interpreting cultural data, with the hopes of improving clarity of results through specific and targeted definitions.  
 
-As our projects are specifically exploring topics relating to popularity, other topics similarly relating to popularity would fall within the scope of these principles.  Potentially, topics that are analogous could borrow from these principles, though they should be cautioned that it will not be a 1:1 transference of values and practices.  
+As our projects are specifically exploring topics relating to popularity, other topics similarly relating to popularity would fall within the scope of these principles.  Potentially, topics that are analogous could borrow from these principles, though they should be cautioned that it will not be a 1:1 transference of values and practices.
+
+These principles are intended for students and researchers working with cultural popularity data, including ratings, reviews, streams, views, and other forms of audience engagement. They are meant to guide data collection, analysis, and interpretation rather than establish one universal way of measuring popularity. They do not necessarily apply to projects that are not concerned with cultural reception or engagement.
 
 ## How We Developed These Principles
 
