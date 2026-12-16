@@ -1,3 +1,7 @@
+## Scope of License
+
+The following CC BY 4.0 license applies to original repository materials unless otherwise specified. Individual datasets and third-party materials are subject to their respective licenses and reuse conditions, as documented in each project's README.
+
 Attribution 4.0 International
 
 =======================================================================
