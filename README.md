@@ -29,6 +29,7 @@ Here are the stages of this project.
 - [Initial Dataset & Audit Plan](initial-custom-dataset-and-audit-plan/groupplan.md)
 - [Group Presentation](final-project/group-presentation.pdf)
 - [Collective Principles](final-project/group-principles.md)
+- [Group Work Log](final-project/group-work-log.md)
 
 *other-stuff is other projects from the course of this semester - unrelated to this project*
 
