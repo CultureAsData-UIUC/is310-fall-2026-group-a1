@@ -140,7 +140,7 @@ All five group members contributed to the discussions that helped us develop our
 
 - Sara Johnson - Created and updated the collective principles document and worked on the group README, repository organization, and licensing.
 - Aashi Agarwal - Contributed to Principle 1, drafted Principle 4, expanded the purpose and scope, added supporting evidence and shared resources, updated the group README, and drafted the group work log.
-- Aidan Lueken - Contributed evidence and discussion relating to infamy vs. enjoyment, barriers to accessing data, and consider how data processing affects the representation of popularity.
+- Aidan Lueken - Contributed evidence and discussion relating to infamy vs. enjoyment, barriers to accessing data, and consider how data processing affects the representation of popularity. Also updated the group README, and created the initial draft designs of the group presentation. 
 - Aadam Pinnow - Contributed evidence relating to the definition of popularity and infamy vs. enjoyment through his research on music popularity.
 - Jack Miller - Contributed evidence relating to barriers to accessing data through his research on audio dramas and updated the collective principles document.
 
