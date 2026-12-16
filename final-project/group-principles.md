@@ -6,8 +6,6 @@
 
 **Repository:** [GitHub repository URL](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a1/tree/main)
 
----
-
 ## Purpose and Scope
 
 These principles aim to address key considerations in gathering and interpreting cultural data, with the hopes of improving clarity of results through specific and targeted definitions.  
@@ -15,8 +13,6 @@ These principles aim to address key considerations in gathering and interpreting
 As our projects are specifically exploring topics relating to popularity, other topics similarly relating to popularity would fall within the scope of these principles.  Potentially, topics that are analogous could borrow from these principles, though they should be cautioned that it will not be a 1:1 transference of values and practices.
 
 These principles are intended for students and researchers working with cultural popularity data, including ratings, reviews, streams, views, and other forms of audience engagement. They are meant to guide data collection, analysis, and interpretation rather than establish one universal way of measuring popularity. They do not necessarily apply to projects that are not concerned with cultural reception or engagement.
-
----
 
 ## How We Developed These Principles
 
@@ -26,7 +22,6 @@ Of note is the fact that not everyone's project 100% reflects these principles. 
 <!--
 Aim for approximately four to six substantive principles. Add or remove the repeated sections below as needed. Give each principle an action-oriented title that communicates useful guidance rather than naming a broad topic.
 -->
----
 
 ## Principle 1: Popularity is subjective - How does the definition of popularity drive data collection?
 
@@ -49,8 +44,6 @@ Supporting evidence: [Data Essay](aashi/data-essay.qmd), [Dataset](aashi/data/mo
 - Different platforms and metrics are not always directly comparable.
 - Data availability may restrict how popularity can be measured.
 - A single metric can still be appropriate for a narrowly defined research question.
-
----
 
 ## Principle 2: Infamy vs. Enjoyment in Determining Popularity
 
@@ -75,8 +68,6 @@ The Pathfinder community has a viewpoint that is more about constructive critici
  - It can be hard to quantify something's "cultural popularity."
  - Some things are very popular in some communities but completely unknown in others.
 
----
- 
 ## Principle 3: Barriers to Accessing Data
 
 **Claim:** Corporate security and private access to important data areas can make answering questions difficult without vast resources and funding.
@@ -101,8 +92,6 @@ This causes challenges in discerning and inferring about trends in popularity of
 - Data availability may restrict how popularity can be measured.
 - Certain areas are harder to access than others which leads to skewed areas of research.
 
----
-
 ## Principle 4: Consider how data processing affects the representation of popularity
 
 **Claim:** The decisions made while processing data, including cleaning, filtering, and categorizing, can affect what cultural objects and opinions are represented in the dataset.
@@ -120,8 +109,6 @@ This causes challenges in discerning and inferring about trends in popularity of
 **Limits or disagreements:**
 - Some data processing decisions are necessary to improve the reliability of the results.
 - It can be difficult to identify all the biases introduced while processing data.
-
----
 
 ## Shared Resources
 
