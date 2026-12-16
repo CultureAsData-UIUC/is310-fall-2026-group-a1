@@ -108,3 +108,7 @@
 - Aashi updated the group README with the project overview, repository organization, reuse guidelines, collective principles summary, and her individual project links.
 - Aashi expanded the purpose and scope of the collective principles, added Principle 4 on data processing, and added supporting evidence and shared resources from her project.
 - Aashi drafted the group work log with the help of AI using the planning documents, Git commit history, and group meeting information.
+
+## December 16, 2026 (Wednesday)
+
+- Aidan added to the newly made Principle 4 and added additions to supporting evidence as well as updating areas of his individual project areas.
