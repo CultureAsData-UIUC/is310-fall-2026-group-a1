@@ -6,6 +6,8 @@
 
 **Repository:** [GitHub repository URL](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a1/tree/main)
 
+---
+
 ## Purpose and Scope
 
 These principles aim to address key considerations in gathering and interpreting cultural data, with the hopes of improving clarity of results through specific and targeted definitions.  
@@ -14,15 +16,17 @@ As our projects are specifically exploring topics relating to popularity, other 
 
 These principles are intended for students and researchers working with cultural popularity data, including ratings, reviews, streams, views, and other forms of audience engagement. They are meant to guide data collection, analysis, and interpretation rather than establish one universal way of measuring popularity. They do not necessarily apply to projects that are not concerned with cultural reception or engagement.
 
+---
+
 ## How We Developed These Principles
 
 To develop these principles, we started with each group member going one by one sharing their topic; why they chose it, their process collecting data, and what they've found so far.  As each person shared, common themes and experiences started popping up.  From there, we delved into those commonalities to see what we all felt was of relevance to more than just our specific experiences.  
 
-Of note is the fact that not everyone's project 100% reflects these principles.  For example, not everyone was looking at audience enjoyment, and so not everyone needed to consider Principle 2: Infamy vs Enjoyment.  However, despite this lack of complete uniformity, we do still agree that all of these are important core ideas to consider when approaching projects, questions, and research that has to do with popularity.  
-
+Of note is the fact that not everyone's project 100% reflects these principles.  For example, not everyone was looking at audience enjoyment, and so not everyone needed to consider Principle 2: Infamy vs Enjoyment.  However, despite this lack of complete uniformity, we do still agree that all of these are important core ideas to consider when approaching projects, questions, and research that has to do with popularity.
 <!--
 Aim for approximately four to six substantive principles. Add or remove the repeated sections below as needed. Give each principle an action-oriented title that communicates useful guidance rather than naming a broad topic.
 -->
+---
 
 ## Principle 1: Popularity is subjective - How does the definition of popularity drive data collection?
 
@@ -44,7 +48,9 @@ Supporting evidence: [Data Essay](aashi/data-essay.qmd), [Dataset](aashi/data/mo
 **Limits or disagreements:** 
 - Different platforms and metrics are not always directly comparable.
 - Data availability may restrict how popularity can be measured.
-- A single metric can still be appropriate for a narrowly defined research question. 
+- A single metric can still be appropriate for a narrowly defined research question.
+
+---
 
 ## Principle 2: Infamy vs. Enjoyment in Determining Popularity
 
@@ -68,6 +74,8 @@ The Pathfinder community has a viewpoint that is more about constructive critici
 **Limits or disagreements:**
  - It can be hard to quantify something's "cultural popularity."
  - Some things are very popular in some communities but completely unknown in others.
+
+---
  
 ## Principle 3: Barriers to Accessing Data
 
@@ -93,9 +101,33 @@ This causes challenges in discerning and inferring about trends in popularity of
 - Data availability may restrict how popularity can be measured.
 - Certain areas are harder to access than others which leads to skewed areas of research.
 
+---
+
+## Principle 4: Consider how data processing affects the representation of popularity
+
+**Claim:** The decisions made while processing data, including cleaning, filtering, and categorizing, can affect what cultural objects and opinions are represented in the dataset.
+
+**Why it matters:** Even though these decisions are often made to improve the quality of a dataset, they can introduce biases and affect what we understand as popularity.
+
+**Evidence:**
+1. Aashi - For my movie dataset, I chose to only keep movies that had at least 25 Letterboxd ratings so that the average ratings were not coming from just a few users. However, through my audit I found that the 917 movies that were removed had lower average critic and audience scores than the movies that were kept. This could have introduced bias towards movies with more positive reception. [Audit Notebook](aashi/notebooks/audit.ipynb)
+
+**Recommended practices:**
+- Document how the data was processed and why.
+- Look at differences in the data before and after processing.
+- Consider how these decisions could affect the representation of popularity.
+
+**Limits or disagreements:**
+- Some data processing decisions are necessary to improve the reliability of the results.
+- It can be difficult to identify all the biases introduced while processing data.
+
+---
+
 ## Shared Resources
 
 List the scholarship, datasets, archives, platforms, APIs, collections, and tools that most directly informed the principles. For each resource, include a link or citation and a short note about its value and any access or reuse restrictions.
+
+---
 
 ## Contributions
 
