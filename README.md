@@ -116,7 +116,7 @@ Link to file: [Initial Dataset](initial-custom-dataset-and-audit-plan/aidan)
 
 - `planning-document/`- Initial group project planning and research ideas.
 - `initial-custom-dataset-and-audit-plan/` - Initial individual datasets and audit plans.
-- `final-project/` -Final individual datasets, data essays, documentation, computational work, group presentation, and collective principles.
+- `final-project/` -Final individual datasets, data essays, documentation, computational work, group presentation, ai chat log for collective group work, and collective principles.
 - `other-stuff/` -Other coursework from the semester unrelated to this project.
 - `setup/` - Shared requirements and dependencies needed to reproduce the group's computational work.
 - `LICENSE.md`- Repository license.
