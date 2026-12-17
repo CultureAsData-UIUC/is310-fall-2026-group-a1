@@ -118,6 +118,8 @@ Supporting Evidence: [Dataset](aidan/data/mixed_comments_annotated.csv).
 - [Rotten Tomatoes Ratings](https://data.mendeley.com/datasets/kbpvrwfp5z/1) - Used to compare critic and audience reception. Licensed under CC BY 4.0.
 - [Letterboxd Ratings](https://huggingface.co/datasets/titouann/letterboxd-10m-movies-ratings-2025) - Used to compare movie reception across platforms. Licensed under CC BY-NC-SA 4.0.
 - [Rotten Tomatoes Critic Reviews](https://huggingface.co/datasets/haoxianc/andrezaza_clapper-massive-rotten-tomatoes-movies-and-reviews) - Used to get context that numerical ratings alone may not show. Licensed under CC0 1.0, but individual review texts may still be copyrighted.
+- [Reddit Thread for D&D](https://www.reddit.com/r/DnD/comments/1dsibb7/why_is_4th_edition_so_hated/) - Used to source part of the data for a dataset.
+- [Reddit Thread for Pathfinder](https://www.reddit.com/r/Pathfinder/comments/1p6c08o/pathfinder_1e_vs_2e_complexity/)
 
 #### Scholarship
 
