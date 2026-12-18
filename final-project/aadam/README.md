@@ -16,7 +16,7 @@ Sources:
  - ChartsDatabase: chartsdatabase.me
  - Music Charts Archive: musicchartsarchive.com
 
-### Method
+### Methods
 
 I combined all 3 weeks of chart data into a single spreadsheet, then uploaded the data into a Jupyter notebook where I was able to transform and analyze it. The first thing I did was simply count up how many songs were released under each label. Then, I simply combined all the non-major label entries into one, which totaled 32 songs. Next, for each label (Universal, Sony, Warner and Independent), I calculated the mean and median rank, total points based off adding up all total song positions (a #1 counts as 100, #2 as 99 etc.), as well as the share of entries and points as percentages. To close out the numerical analysis, I wanted to calculate the breakdown of unique artists by label.
 For the data visualization, I started by generating a bar chart of the label breakdown for all 3 weeks across the 3 years. I then created a boxplot and scatter plot of rank by label (with an inverted y-axis so #1 is at the top) to show whether independent tracks cluster lower on the chart or compete evenly in the Top 10. Finally, I created a grouped bar chart of top 10 vs. full Hot 100 to compare each major label's share of the Top 10 against its share of the full 100 to highlight top of chart concentration. 
