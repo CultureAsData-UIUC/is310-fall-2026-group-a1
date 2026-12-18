@@ -2,7 +2,7 @@
 
 ### Research Question
 
-How difficult is it to have a successful hit song on the Billboard Hot 100 as an artist signed to an independent label.
+How difficult is it to have a successful hit song on the Billboard Hot 100 as an artist signed to an independent label?
 
 ### Dataset
 
