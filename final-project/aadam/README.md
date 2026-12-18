@@ -42,4 +42,4 @@ To reproduce the dataset and audit -
   
   import seaborn as sns
 
-6. Open notebooks/audit.ipynb and run all the cells with aadam as the working directory to reproduce the audit and visuals.
+5. Open notebooks/audit.ipynb and run all the cells with aadam as the working directory to reproduce the audit and visuals.
