@@ -37,7 +37,9 @@ To reproduce the dataset and audit -
 5. Run the following commands from the aadam folder:
 
   import pandas as pd
+  
   import matplotlib.pyplot as plt
+  
   import seaborn as sns
 
 6. Open notebooks/audit.ipynb and run all the cells with aadam as the working directory to reproduce the audit and visuals.
