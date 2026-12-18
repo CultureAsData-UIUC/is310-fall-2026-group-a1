@@ -1,0 +1,74 @@
+---
+title: "Independent Chart Success in the United States"
+subtitle: "Optional subtitle"
+author: "Aadam Pinnow"
+date: "2026-12-18"
+group: "A1"
+format:
+  html:
+    toc: true
+    code-fold: true
+---
+
+## Introduction
+
+For my project, I took a look at the United States Billboard music charts. I’ve always had a deep love for music and have always been drawn to what songs are popular and why they’re as successful as they are. I was curious as to how difficult it would be for an artist not signed to a major label to get a hit song, which I classify as a song that ends up on the Billboard Hot 100. As I have always been interested in music, I knew beforehand that there are 3 major labels in the United States that the majority of popular music is released under. They are Universal, Sony and Warner music groups. I expected the majority of the songs to be released under these labels with a couple more minor labels mixed in there. Due to the dominance of short-form platforms like TikTok and Instagram during the 2020s changing the way people consume and discover music, artists can now promote their music directly to fans instead of being forced to go through a major label. However, I believe these effects are limited, and the vast majority of hit songs are still going to be backed by artists signed to a major record label. For my dataset, I started by looking at the Billboard Hot 100 from the week of November 7th, 2026. I took the top 50 songs on the chart, manually documenting the artist name, song name, and label the song was released under for each song in the top 50. It’s also worth noting that a lot of songs were released under multiple labels, with joint contracts between a major label and a smaller independent label. There are also many songs released under labels owned by one of the 3 major labels. To account for this, I said that if at least one of the labels a song is released under is or is owned by one of the 3 major labels, I counted it as being released by that label as they probably did most of the promotion and gave most of the funding. I then had to take to archive websites, as all previous weeks of the Hot 100 are locked behind a paywall on Billboard’s official website. I found a website that contains all previous weeks of the Hot 100, as well as the option to export them as a CSV file. I took the bottom 50 songs from the aforementioned week and copied the data into my dataset. I also used two more charts from exactly a year and two years before that week, to ensure that there would be fresh songs that I could analyze. It’s important to look at these datasets together to get a full picture of the current music landscape and how much of it is controlled by major labels.
+
+
+## Creating the Custom Dataset
+
+<!--
+For my custom dataset, I looked at the top 50 of the Billboard Hot 100 from the week of November 7th, 2026. The Hot 100 is the best gauge of what songs are currently popular, as it factors in all forms of sales including streaming and physical sales. Because of this, looking at the top 50 is a good indication of what the most popular songs in the country are at any given moment. I put the artist, label they’re signed to, and song name into a dataset for every song in the top 50. I made sure to include every song to get a full picture of the artists who are successful. Throughout my process, I ran into a handful of songs that were by multiple artists. For these songs, I just listed the label of the primary artist listed first, while also checking that the other artist on the song is also signed to a major label. I didn’t run into any instances where the main artist was signed to a major label but the featured artist wasn’t, so this wasn’t much of an issue. I also decided to only use the parent companies of labels. If an artist is signed to a label owned by another label, I used the parent label for more consistency across my data.
+-->
+
+## Auditing Existing Culture as Data
+
+<!--
+Due to the previous Hot 100 weeks being locked behind a paywall on the official Billboard website, I had to turn to other websites to get data from previous weeks. I found a website called chartsdatabase.me that contains all previous Hot 100 weeks and allows you to download them as CSV files, including the label(s) the songs are released under. I used this for the bottom 50 of the chart I used previously, as well as two other weeks from a year and two years prior. Due to there being many websites of Billboard chart archives, I was able to use another website called https://musicchartsarchive.com to manually audit the data. For this audit, I wanted to make sure the song data lined up across both websites for each song. As I assume these websites take the data directly from Billboard’s website instead of manually entering it every week, I assumed everything would line up, which it did. I didn’t omit any songs to reduce any bias one way or the other.
+-->
+
+## What the Datasets Reveal Together
+
+<!--
+Creating my own data made me more rigorous and mindful in my audit, and my audit gave me a much higher sample size for my results. As I am looking to pursue a career in data science, it was great practice to both create my own dataset and audit an existing one, as I will likely have to do both in the future. The fact that both datasets have the same variables means that they can be seamlessly joined to give 3 whole weeks of Hot 100 data. Once I had my data, I was able to use my Jupyter notebook to modify and analyze it.
+The first thing I did was simply count up how many songs were released under each label. As I expected, the vast majority were released under the 3 major labels. Universal has the most by far with 136 songs, with Sony having 77 and Warner having 55. A couple independent labels managed to have 2 or 3 such as Double P and UnitedMasters, however the majority of independent labels only managed to get 1 song on the charts for the 3 weeks I analyzed. Then, I simply combined all the non-major label entries into one, which totaled 32 songs. I then wanted to see if there was any difference in the breakdown of label domination between years, however I didn’t notice a significant shift. The most noticeable change was Universal Music Group jumping from 41% to 54% from 2024 to 2025, before going back down to 41% in 2026. This is as to be expected, as not much is likely to change in the span of 3 years. Next, for each label (Universal, Sony, Warner and Independent), I calculated the mean and median rank, total points based off adding up all total song positions (a #1 counts as 100, #2 as 99 etc.), as well as the share of entries and points as percentages. This further confirms that Universal is about twice as big as Sony and Warner in terms of chart success, with them having 45.3% of the entries versus Sony and Warner having 25.7% and 18.3% respectively. All independent labels together only make up 10.7% of the songs on the charts. To close out the numerical analysis, I wanted to calculate the breakdown of unique artists by label. The results were as expected, as Universal has 37.7% of all the artists across the 3 weeks, Sony and Warner having 27.3% and 20.1% respectively, and independent artists having 14.9% of the Hot 100.
+For the data visualization, I started by generating a bar chart of the label breakdown for all 3 weeks across the 3 years. As mentioned before, the percentages stayed pretty consistent across the 3 weeks. I then created a box plot and scatter plot of rank by label (with an inverted y-axis so #1 is at the top) to show whether independent tracks cluster lower on the chart or compete evenly in the Top 10. From this, we can see that the range of independent songs is much smaller and lower on the charts than the major labels as expected. The independent songs are also almost exclusively clustered at the bottom, except for a couple outliers at the top. Finally, I created a grouped bar chart of top 10 vs. full Hot 100 to compare each major label's share of the Top 10 against its share of the full 100 to highlight top of chart concentration. From this, we are able to see that Universal Music Group is the only label to have its percentage of songs in the top 10 be higher than its overall percentage of the top 100, showing that not only does it take up the majority of the overall charts, it also takes up 70% of the top 10 as well. Meanwhile Sony and Warner only take up 16.7% and 10% respectively, whereas independent labels only make up 3.3%.
+-->
+
+
+## Limits, Ethics, and Uncertainty
+
+<!--
+The main issue with this project is that the scope is limited. My data takes place over the span of 3 years, which is not a significant amount of time. While I do think my sample accurately reflects the current breakdown of label dominance against independent artists, a longer timeline of data could give a better idea of how the breakdown has changed over time. AI was only used to troubleshoot code which I was able to verify by running the Jupyter notebook. I originally wanted to break the independent artist category down by label, but since each one only had 1-3 songs, with the majority having only 1, this seemed unnecessary. Another minor issue is that I was unable to verify which label a couple of the independent artists belong to, however this was inconsequential as I ended up grouping all independent artists into one category.
+-->
+
+## Conclusion
+
+<!--
+From this data analysis, I can confidently conclude that it is significantly harder to have a successful hit song in the United States as an independent artist than if you were signed to a major label. From looking at chart data from the past couple years, it is clear that the major labels, specifically Universal Music Group, control the majority of the charts, as they have the money and resources to promote music that smaller independent artists just don’t have. While social media is making it easier for smaller, unsigned artists to promote their music and find their audience, they are still at a severe disadvantage when it comes to chart success. This also shows that a lot of artists who portray themselves as independent with grassroots success are actually backed by major labels and are just doing to seem more relatable and authentic to fans. The 3 major labels in the United States, Universal, Sony and Warner, have majority control over the charts, both in terms of songs and artists.
+-->
+
+## Reproducibility and Reuse
+
+- **Group repository:** [Repository name](https://github.com/)
+- **Custom dataset:** [Dataset filename or folder](https://github.com/)
+- **Notebook and code:** [Notebook or code folder](https://github.com/)
+- **Documentation:** [README or data dictionary](https://github.com/)
+- **License and reuse conditions:** Replace this text with the relevant license and any ethical or practical limits on reuse.
+- **Suggested citation:** Replace this text with a citation for your dataset and essay.
+
+## Works Cited
+
+<!--
+List the scholarship and cultural sources cited in the essay using one consistent citation style.
+
+Markdown footnotes can provide brief clarifications without interrupting the main argument. Add the marker immediately after the relevant sentence:
+
+This category changed during the data-cleaning process.[^category-note]
+
+Then define the note on its own line elsewhere in the document:
+
+[^category-note]: The original category combined adaptations with Tolkien's published works, so I divided it into two fields.
+
+Footnotes should supplement the essay. Put complete citations in the Works Cited section using one consistent citation style.
+-->
