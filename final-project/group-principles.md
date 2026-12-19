@@ -120,21 +120,23 @@ Supporting Evidence: [Dataset](aidan/data/mixed_comments_annotated.csv).
 - [Rotten Tomatoes Critic Reviews](https://huggingface.co/datasets/haoxianc/andrezaza_clapper-massive-rotten-tomatoes-movies-and-reviews) - Used to get context that numerical ratings alone may not show. Licensed under CC0 1.0, but individual review texts may still be copyrighted.
 - [Reddit Thread for D&D](https://www.reddit.com/r/DnD/comments/1dsibb7/why_is_4th_edition_so_hated/) - Used to source part of the data for a dataset.
 - [Reddit Thread for Pathfinder](https://www.reddit.com/r/Pathfinder/comments/1p6c08o/pathfinder_1e_vs_2e_complexity/) - Used to source part of the data for a dataset.
+- [Pocket Casts](https://pocketcasts.com/podcasts) - Used to create a dataset.
+- [Reddit Thread of Audio Drama Recommendations by Genre](https://www.reddit.com/r/podcasts/comments/aknnta/looking_for_a_new_audio_drama_heres_a_list_of_100/) - Used as an existing dataset.
 
 #### Scholarship
 
-- [Bondi et al. (2025)](https://doi.org/10.1287/mnsc.2022.03281) - Helped explain how differences in user populations can affect ratings.
 - [Baugher and Ramos (2017)](https://digitalcommons.kennesaw.edu/amj/vol5/iss3/9/) - Looked at differences in movie ratings across platforms.
+- [Bondi et al. (2025)](https://doi.org/10.1287/mnsc.2022.03281) - Helped explain how differences in user populations can affect ratings.
 - [Bowker and Star (1999)](https://mitpress.mit.edu/9780262024617/sorting-things-out/) - Helped explain how categorization can affect what information is represented.
+- [Dhiman, B. (2023)](https://doi.org/10.36227/techrxiv.22697422.v1) - Details the history of radio and audio dramas.
 
 #### Tools
 
 - Python and pandas - Used for cleaning, processing, and analyzing data.
 - Jupyter Notebook - Used to document computational work and audit datasets.
 - Matplotlib - Used to visualize findings.
+- Altair - Used to visualize findings.
 - GitHub - Used to share and document our projects.
-
-## Contributions
 
 ## Contributions
 
@@ -144,6 +146,6 @@ All five group members contributed to the discussions that helped us develop our
 - Aashi Agarwal - Contributed to Principle 1, drafted Principle 4, expanded the purpose and scope, added supporting evidence and shared resources, updated the group README, and drafted the group work log.
 - Aidan Lueken - Contributed evidence and discussion relating to infamy vs. enjoyment, barriers to accessing data, and consider how data processing affects the representation of popularity. Also updated the group README, and created the initial draft designs of the group presentation. 
 - Aadam Pinnow - Contributed evidence relating to the definition of popularity and infamy vs. enjoyment through his research on music popularity.
-- Jack Miller - Contributed evidence relating to barriers to accessing data through his research on audio dramas and updated the collective principles document.
+- Jack Miller - Contributed evidence relating to barriers to accessing data through their research on audio dramas and updated the collective principles document.
 
 More details about our individual contributions, group meetings, and division of labor can be found in our [Group Work Log](group-work-log.md).
