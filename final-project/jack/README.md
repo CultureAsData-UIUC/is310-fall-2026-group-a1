@@ -2,7 +2,8 @@
 
 This project's goal was to create one custom dataset, and to audit one existing dataset.  My chosen topic of interest was audio dramas, with a focus on genre trends.  
 
-For additional exploration into the findings from this, head on over to `data-essay.md`!  
+For additional exploration into the findings from this, head on over to [the data essay portion](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a1/blob/main/final-project/jack/data-essay.md)!  
+
 
 ## Files
 
@@ -22,6 +23,7 @@ For additional exploration into the findings from this, head on over to `data-es
 
 `existing-dataset-charts.ipynb`: A Jupyter Notebook that creates a series of charts based on the existing dataset.
 
+
 ## How to use
 
 Download the project files, and open the project folder in the terminal.  To install all required libraries, run:
@@ -30,7 +32,9 @@ Download the project files, and open the project folder in the terminal.  To ins
 pip install -r requirements.txt
 ```
 
-**To use the Custom Dataset script:**
+-----
+
+#### To use the Custom Dataset script:
 
 In the terminal, run:
 
@@ -42,7 +46,9 @@ This will automatically start the script.  It will prompt you to add data about 
 
 >Note: In order for the script to function, you must have a file named `custom-dataset.json` in the project folder with at least one structured audio drama.  
 
-**To use the Existing Dataset script:**
+-----
+
+#### To use the Existing Dataset script:
 
 In the terminal, run:
 
@@ -56,9 +62,11 @@ This will automatically start the script.  It will prompt you to add data about 
 
 >Note2: This script was developed specifically for reformatting [this existing dataset](https://www.reddit.com/r/podcasts/comments/aknnta/looking_for_a_new_audio_drama_heres_a_list_of_100/).  Your mileage may vary if adapting this script to other datasets.  
 
-**To load either dataset Jupyter Notebook:**
+-----
 
-Run: 
+#### To load either dataset's Jupyter Notebook:
+
+In the terminal, run: 
 
 ```
 jupyter notebook
@@ -67,6 +75,7 @@ jupyter notebook
 This will automatically open the Jupyter Notebook in a browser tab.  Select your desired `.ipynb` file.  If any of the data does not show up, navigate to the `Run` in the menu bar, and select `Run All Cells`.  
 
 When you are finished, type `Ctrl + C` in the terminal to shut down your Jupyter Notebook session.  
+
 
 ## AI use
 
