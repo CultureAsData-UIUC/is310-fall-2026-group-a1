@@ -5,7 +5,7 @@ from rich.console import Console
 from rich.table import Table
 
 console = Console()
-output_file = Path("custom-dataset.json")
+output_file = Path("data/custom-dataset.json")
 audio_dramas = []
 
 
@@ -99,7 +99,7 @@ for entry_number in range(1):
     else:
         console.print("[red]This audio drama will not be saved.[/red]")
 
-with open("custom-dataset.json", "r+") as file:
+with open("data/custom-dataset.json", "r+") as file:
 	audio_dramas = json.load(file)
 	audio_dramas.append(new_audio_drama)
 	file.seek(0)
