@@ -33,7 +33,10 @@ reviews = reviews.rename(columns={
 annotations = annotations[[
     "rt_id",
     "review_theme",
-    "review_observation"
+    "review_observation",
+    "subject_topic",
+    "secondary_theme",
+    "annotation_confidence"
 ]]
 
 df = pd.merge(movies, reviews, on="rt_id", how="left")

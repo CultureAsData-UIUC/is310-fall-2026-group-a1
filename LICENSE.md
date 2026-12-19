@@ -1,3 +1,14 @@
+## Scope of License
+
+The following CC BY 4.0 license applies to original repository materials unless otherwise specified. Individual datasets and third-party materials are subject to their respective licensing and reuse conditions.
+
+Individual dataset licenses:
+- [Aashi's Movie Reception Dataset](final-project/aashi/README.md#data-access-and-reuse) - CC BY-NC-SA 4.0.
+
+Refer to each individual project's documentation for specific licensing and reuse conditions.
+
+---
+
 Attribution 4.0 International
 
 =======================================================================
