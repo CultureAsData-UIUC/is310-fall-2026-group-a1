@@ -1,0 +1,765 @@
+[
+    {
+        "title": "A Canticle for Leibowitz",
+        "broadcat": "Classic",
+        "subcat": "Radio Dramas",
+        "genre": "Science Fiction,Post Apocalypse",
+        "summary": "A post-apocalyptic science fiction novel by American writer Walter M. Miller, Jr. Considered one of the classics of science fiction, it won the 1961 Hugo Award for best science fiction novel."
+    },
+    {
+        "title": "The Hitchhiker's Guide to the Galaxy",
+        "broadcat": "Classic",
+        "subcat": "Radio Dramas",
+        "genre": "Science Fiction,Comedy",
+        "summary": "The comedic science fiction trilogy of five books,which originated as a radio comedy broadcast on BBC Radio 4 in 1978."
+    },
+    {
+        "title": "The War of the Worlds",
+        "broadcat": "Classic",
+        "subcat": "Radio Dramas",
+        "genre": "NaN",
+        "summary": "The complete 1938 broadcast of HG Well's famous novel of the same name. This broadcast is rumored to have caused widespread public panic, though the extent of listener response has been debated."
+    },
+    {
+        "title": "Star Wars",
+        "broadcat": "Classic",
+        "subcat": "Radio Dramas",
+        "genre": "NaN",
+        "summary": "An expanded audio drama of the original movie trilogy, produced by NPR."
+    },
+    {
+        "title": "Relic Radio: Classic Radio Drama",
+        "broadcat": "Classic",
+        "subcat": "Radio Dramas",
+        "genre": "NaN",
+        "summary": "Classic old time radio drams converted into podcast format."
+    },
+    {
+        "title": "Join the Party",
+        "broadcat": "Fantasy",
+        "subcat": "Actual Play",
+        "genre": "Adventure,Drama",
+        "summary": "A collaborative storytelling and roleplaying podcast. That means friends create a story together, chapter by chapter, that everyone from seasoned players to true beginners can enjoy. Where else can you get adventure, intrigue, magic, drama, and lots of high fives all in one place?"
+    },
+    {
+        "title": "Crit Faced",
+        "broadcat": "Fantasy",
+        "subcat": "Actual Play",
+        "genre": "NaN",
+        "summary": "Five fantasy authors play DND as characters from their respective universes."
+    },
+    {
+        "title": "20 Sided Stories",
+        "broadcat": "Fantasy",
+        "subcat": "Actual Play",
+        "genre": "Post Apocalypse,Mystery,Anthology",
+        "summary": "Actual play anthology, tackling a different theme each season. So far they've done Post-Apocalyptic, Victorian Mystery, and a parody retelling of Pokemon."
+    },
+    {
+        "title": "The Adventure Zone: Amnesty",
+        "broadcat": "Fantasy",
+        "subcat": "Actual Play",
+        "genre": "NaN",
+        "summary": "I'd be surprised if you haven't heard of the McElroy brother's DND podcast. They're one of the most well known out there, and for good reason."
+    },
+    {
+        "title": "Here Be Dragons",
+        "broadcat": "Fantasy",
+        "subcat": "Adventure",
+        "genre": "NaN",
+        "summary": "A team of women explore the Bermuda Triangle in a submarine, hunting for sea monsters. Lots of varied mythology here, including Inuit shapeshifters."
+    },
+    {
+        "title": "Mount Olympus University",
+        "broadcat": "Fantasy",
+        "subcat": "Famous Characters Reimagined",
+        "genre": "Supernatural",
+        "summary": "A girl starts a radio show at a college for gods and supernatural beings. It's a feel-good story with great character relationships, and the intro song is one of my favorites."
+    },
+    {
+        "title": "Public Domain Universe",
+        "broadcat": "Fantasy",
+        "subcat": "Famous Characters Reimagined",
+        "genre": "Adventure",
+        "summary": "Classic characters on modern adventures. Candide is hunted in the Most Dangerous game, Tom Sawyer witnesses the murder of William Frankenstein, and fairy godmothers use royal balls for recruiting purposes."
+    },
+    {
+        "title": "Flyest Fables",
+        "broadcat": "Fantasy",
+        "subcat": "Folktales",
+        "genre": "Anthology",
+        "summary": "Loosely connected anthology of stories based on African American folklore. Each character is connected by a magic book that brings stories to life."
+    },
+    {
+        "title": "The Details",
+        "broadcat": "Fantasy",
+        "subcat": "Interviews",
+        "genre": "NaN",
+        "summary": "A short podcast in three parts about an interview with the actual devil."
+    },
+    {
+        "title": "Everything is Alive",
+        "broadcat": "Fantasy",
+        "subcat": "Interviews",
+        "genre": "NaN",
+        "summary": "Interviews with random, ordinary objects, who respond as if they were alive."
+    },
+    {
+        "title": "Greater Boston",
+        "broadcat": "Fantasy",
+        "subcat": "Left of Reality",
+        "genre": "NaN",
+        "summary": "An alternate-universe Boston with a hint of weird. Fans of shows like Parks & Recreation will probably enjoy."
+    },
+    {
+        "title": "Point Mystic",
+        "broadcat": "Fantasy",
+        "subcat": "Magical Realism",
+        "genre": "Mystery",
+        "summary": "The cult radio show of stories that defy explanation. Come with us in search of the stories behind the magic, the mystery, and the unexplained."
+    },
+    {
+        "title": "The Far Meridian",
+        "broadcat": "Fantasy",
+        "subcat": "Magical Realism",
+        "genre": "Time Travel",
+        "summary": "A magical realism story in which an agoraphobic woman travels through time in her lighthouse."
+    },
+    {
+        "title": "Tumanbay",
+        "broadcat": "Fantasy",
+        "subcat": "Political Epic",
+        "genre": "NaN",
+        "summary": "A story of slaves, spies, armies, betrayals, assassinations, deserts and plagues set in set in a civilisation that might be from the distant past or the unknowable future."
+    },
+    {
+        "title": "Interference",
+        "broadcat": "Fantasy",
+        "subcat": "Romance",
+        "genre": "Supernatural,Adventure",
+        "summary": "A slowburn paranormal romance with adventure elements, featuring queer actors and characters. It tells the story of an interplanar glitch that brings two women together, and their struggle to keep it that way."
+    },
+    {
+        "title": "Kaleidotrope",
+        "broadcat": "Fantasy",
+        "subcat": "Romance",
+        "genre": "NaN",
+        "summary": "Two guys host a radio show on love advice at a school known for helping people find their soulmates."
+    },
+    {
+        "title": "Love and Luck",
+        "broadcat": "Fantasy",
+        "subcat": "Romance",
+        "genre": "NaN",
+        "summary": "A slice of life queer romance story with a touch of magic, it follows the relationship between two men, Jason and Kane, as their love grows both for each other and their community."
+    },
+    {
+        "title": "The Once and Future Nerd",
+        "broadcat": "Fantasy",
+        "subcat": "Tolkien Fantasy",
+        "genre": "High Fantasy",
+        "summary": "A serialized audio drama podcast about three teenagers from modern-day Pennsylvania who find themselves trapped in a High Fantasy world full of powerful magic and feudal intrigue."
+    },
+    {
+        "title": "Inn Between",
+        "broadcat": "Fantasy",
+        "subcat": "Tolkien Fantasy",
+        "genre": "NaN",
+        "summary": "A party of fantasy adventurers tell stories while resting between quests at a magical inn."
+    },
+    {
+        "title": "Kalila Stormfire's Economical Magickal Services",
+        "broadcat": "Fantasy",
+        "subcat": "Urban Fantasy",
+        "genre": "NaN",
+        "summary": "A witch sets up shop in a small community to offer her magickal services. Each episode is deeply thematic and introspective."
+    },
+    {
+        "title": "The Magical History of Knox County",
+        "broadcat": "Fantasy",
+        "subcat": "Urban Fantasy",
+        "genre": "Adventure",
+        "summary": "A local radio station covers magical phenomena. With monsters, poachers, sigils,scientists, and a talking toad, it's gonna be a very strange adventure."
+    },
+    {
+        "title": "Violet Beach",
+        "broadcat": "Fantasy",
+        "subcat": "Young Adult",
+        "genre": "Horror,Drama",
+        "summary": "An experimental soft-horror dramadey ya slice-of-life series told through short monologues."
+    },
+    {
+        "title": "Mythos",
+        "broadcat": "Science Fiction/Fantasy",
+        "subcat": "Science Fantasy",
+        "genre": "Science Fiction,Fantasy",
+        "summary": "A science fantasy audio drama series where a young mage finds herself crossing the galaxy in search of a mysterious and ancient relic."
+    },
+    {
+        "title": "Redwing",
+        "broadcat": "Science Fiction/Fantasy",
+        "subcat": "Superpowers",
+        "genre": "Science Fiction,Fantasy,Superhero",
+        "summary": "By day, Jordan Redfield-Wade is a billionaire philanthropist and private investigator, but by night, he protects the people of New Ark City as RedWing, the masked vigilante."
+    },
+    {
+        "title": "Super Ordinary",
+        "broadcat": "Science Fiction/Fantasy",
+        "subcat": "Superpowers",
+        "genre": "Science Fiction,Fantasy,Superhero",
+        "summary": "A girl discovers she has powers that are triggered by panic attacks. Unable to control them, she's considered a supervillain. Now she's decided to tell her story."
+    },
+    {
+        "title": "The Beacon",
+        "broadcat": "Science Fiction/Fantasy",
+        "subcat": "Superpowers",
+        "genre": "Science Fiction,Fantasy",
+        "summary": "A hapless college student finds herself in possession of the magical ability to create fire and the target of a giant wolf monster - both things that should not exist."
+    },
+    {
+        "title": "The Bright Sessions",
+        "broadcat": "Science Fiction/Fantasy",
+        "subcat": "Superpowers",
+        "genre": "Science Fiction,Supernatural",
+        "summary": "A science fiction podcast that follows a group of therapy patients. But these are not your typical patients - each has a unique supernatural ability."
+    },
+    {
+        "title": "Marsfall",
+        "broadcat": "Science Fiction",
+        "subcat": "Alien Planet",
+        "genre": "NaN",
+        "summary": "This follows some of the earliest colonists to settle on Mars in the year 2047, and each episode continues the story from a different character\u2019s perspective."
+    },
+    {
+        "title": "The Orphans",
+        "broadcat": "Science Fiction",
+        "subcat": "Alien Planet",
+        "genre": "NaN",
+        "summary": "A tale of survival on an unknown world. The Orphans is a cinematic audio drama chronicling the castaways of downed starship, The Venture."
+    },
+    {
+        "title": "Tides",
+        "broadcat": "Science Fiction",
+        "subcat": "Alien Planet",
+        "genre": "NaN",
+        "summary": "A science-forward audio drama following a biologist stranded on an alien moon with monstrous tidal waves."
+    },
+    {
+        "title": "Sayer",
+        "broadcat": "Science Fiction",
+        "subcat": "Artificial Intelligence",
+        "genre": "NaN",
+        "summary": "Set on Earth\u2019s man-made second moon, Typhon, the eponymous SAYER is a highly advanced, self-aware AI created to help acclimate new residents to their new lives."
+    },
+    {
+        "title": "Edict Zero: FIS",
+        "broadcat": "Science Fiction",
+        "subcat": "Cyber Punk",
+        "genre": "Law Enforcement Procedural,Mystery,Fantasy,Dark Fantasy",
+        "summary": "A mix of science fiction, law enforcement procedural, suspense/mystery, and dark fantasy. Listeners have made comparisons to Bladerunner, The X Files, The Matrix, Tron, and a diversity of shows."
+    },
+    {
+        "title": "Splintered Caravan",
+        "broadcat": "Science Fiction",
+        "subcat": "Cyber Punk",
+        "genre": "Action,Adventure,Drama",
+        "summary": "Influenced by heist stories and films like Blade Runner and Shadowrun, this tells the stories of chosen families, unlikely partnerships, explosive missions, and everyone who gets wrapped up in them."
+    },
+    {
+        "title": "Steal the Stars",
+        "broadcat": "Science Fiction",
+        "subcat": "Drama",
+        "genre": "Romance",
+        "summary": "The story of two government employees guarding a top-secret UFO. They fall in love and decide to steal the alien craft they've been guarding, exposing its secrets to the world."
+    },
+    {
+        "title": "Joseph",
+        "broadcat": "Science Fiction",
+        "subcat": "Dystopian",
+        "genre": "Adventure",
+        "summary": "Set in The futuristic City of Polaris, Joseph the Bounty Hunter is asked to do the impossible as he takes on his most dangerous bounty contract yet."
+    },
+    {
+        "title": "Janus Descending",
+        "broadcat": "Science Fiction",
+        "subcat": "Space Horror",
+        "genre": "Horror",
+        "summary": "Two xenoarcheologists survey an alien planet and the remains of its lost civilization. It turns into a game of cat and mouse as they are left to face the creatures that killed the planet in the first place."
+    },
+    {
+        "title": "\\The Hyacinth Disaster",
+        "broadcat": "Science Fiction",
+        "subcat": "Space Horror",
+        "genre": "Horror,Dystopian",
+        "summary": "To the mining crews that work the asteroid belt between Mars and Jupiter, life is harsh and lives are cheap. If some miners fall victim to warring supercorporations, what is that to the companies?"
+    },
+    {
+        "title": "Girl in Space",
+        "broadcat": "Science Fiction",
+        "subcat": "Space Opera",
+        "genre": "NaN",
+        "summary": "On a dying ship in the farthest reaches of space, a scientist fights for survival (and patience with the on-board A.I.). Who is she? No one knows. But a lot of dangerous entities really want to find out."
+    },
+    {
+        "title": "The Strange Case of the Starship Iris",
+        "broadcat": "Science Fiction",
+        "subcat": "Space Opera",
+        "genre": "NaN",
+        "summary": "The only survivor of the explosion that destroyed her spaceship, biologist Violet Liu joins a ragtag crew of smugglers."
+    },
+    {
+        "title": "We Fix Space Junk",
+        "broadcat": "Science Fiction",
+        "subcat": "Space Opera",
+        "genre": "Comedy",
+        "summary": "The tale of two female repairmen as they tackle jobs across the galaxy while fighting against the company that put them there. It starts off rich with dry humor but grows more serious."
+    },
+    {
+        "title": "Wolf 359",
+        "broadcat": "Science Fiction",
+        "subcat": "Space Opera",
+        "genre": "NaN",
+        "summary": "A dysfunctional crew deals with daily life-or-death emergencies while searching for signs of alien life and discovering there might be more to their mission than they thought."
+    },
+    {
+        "title": "Sage and Savant",
+        "broadcat": "Science Fiction",
+        "subcat": "Steampunk",
+        "genre": "Time Travel",
+        "summary": "A laboratory accident during a galvanization experiment will see our heroes embark on an adventure across the boundaries of space and time itself."
+    },
+    {
+        "title": "ars Paradoxica",
+        "broadcat": "Science Fiction",
+        "subcat": "Time Travel",
+        "genre": "Historical Fiction",
+        "summary": "A love letter to physics, fiction, and the future. It's a disorienting journey through spacetime and the Cold War. It's the best damn time travel story I've ever heard."
+    },
+    {
+        "title": "Time Trip!",
+        "broadcat": "Science Fiction",
+        "subcat": "Time Travel",
+        "genre": "Adventure",
+        "summary": "An unfortunate accident hurls Private Timeskipper into the quantum plane. Now he must find his way back home with the help of friends and family, or remain lost in the void of time forever."
+    },
+    {
+        "title": "Limetown",
+        "broadcat": "Mystery",
+        "subcat": "Investigative Reporting",
+        "genre": "NaN",
+        "summary": "Ten years ago, over three hundred people disappeared from a small town. Reporter Lia Haddock asks the question once more, \"What happened to the people of Limetown?\""
+    },
+    {
+        "title": "The Black Tapes",
+        "broadcat": "Mystery",
+        "subcat": "Investigative Reporting",
+        "genre": "Supernatural,Drama",
+        "summary": "A serialized docudrama about one journalist's search for truth, her enigmatic subject's mysterious past, and the literal and figurative ghosts that haunt them both."
+    },
+    {
+        "title": "Wolverine: The Long Night",
+        "broadcat": "Mystery",
+        "subcat": "Investigative Reporting",
+        "genre": "Superhero",
+        "summary": "Two agents arrive in Alaska to investigate a fishing boat massacre and cross paths with Wolverine. The opening season in what may become a Marvel Podcast Universe, starring Richard Armitage."
+    },
+    {
+        "title": "Gone",
+        "broadcat": "Mystery",
+        "subcat": "Isolation Mystery",
+        "genre": "NaN",
+        "summary": "There\u2019s no way to plan for being alone. This is a story about what happens when the world goes dark, and everyone else is gone."
+    },
+    {
+        "title": "Unplaced",
+        "broadcat": "Mystery",
+        "subcat": "Isolation Mystery",
+        "genre": "NaN",
+        "summary": "The story of a woman who wakes up one day to find that no one can see or hear her, and everyone she knows is slowly forgetting about her."
+    },
+    {
+        "title": "Lesser Gods",
+        "broadcat": "Mystery",
+        "subcat": "Murder Mystery",
+        "genre": "NaN",
+        "summary": "A murder mystery story set in the future, when all but five human beings have lost the ability to reproduce."
+    },
+    {
+        "title": "Congeria",
+        "broadcat": "Mystery",
+        "subcat": "Noir",
+        "genre": "NaN",
+        "summary": "Join private detective Jenny Walker as she searches for a missing girl named Claire. Her search puts her in the crosshairs of a mysterious scientist, a ruthless hitman, and a charismatic cult leader."
+    },
+    {
+        "title": "Kane and Feels: Paranormal Investigators",
+        "broadcat": "Mystery",
+        "subcat": "Noir",
+        "genre": "Supernatural",
+        "summary": "In a city that never sleeps, the veil between waking and dreaming can fray at the edges. Enter Lucifer Kane, an academic whose knowledge of the other side is unparalleled, and Brutus Feels, an empathic ex-cop with fists of iron."
+    },
+    {
+        "title": "The Penumbra Podcast",
+        "broadcat": "Mystery",
+        "subcat": "Noir",
+        "genre": "NaN",
+        "summary": "The Penumbra Podcast bends genre and gender, telling stories you recognize in ways you don\u2019t expect."
+    },
+    {
+        "title": "What's the Frequency?",
+        "broadcat": "Mystery",
+        "subcat": "Noir",
+        "genre": "Historical Fiction",
+        "summary": "What\u2019s the Frequency is a \u201cpsychedelic noir\u201d audio drama set in 1940s Los Angeles."
+    },
+    {
+        "title": "Archive 81",
+        "broadcat": "Horror",
+        "subcat": "Archive Horror",
+        "genre": "Found Footage",
+        "summary": "A found footage horror / New Weird podcast about ritual, stories, and sound."
+    },
+    {
+        "title": "The Magnus Archives",
+        "broadcat": "Horror",
+        "subcat": "Archive Horror",
+        "genre": "Fiction,Anthology,Supernatural",
+        "summary": "A weekly horror fiction anthology podcast examining what lurks in the archives of the Magnus Institute, an organisation dedicated to researching the esoteric and the weird."
+    },
+    {
+        "title": "Station Blue",
+        "broadcat": "Horror",
+        "subcat": "Arctic Isolation",
+        "genre": "NaN",
+        "summary": "An atmospheric isolation horror following the caretaker of an Antarctic Research Facility as he struggles with mental illness, a broken heart and the suffocating presence of Station Blue."
+    },
+    {
+        "title": "The White Vault",
+        "broadcat": "Horror",
+        "subcat": "Arctic Horror",
+        "genre": "NaN",
+        "summary": "Explore the far reaches of the world\u2019s horrors. Follow the collected records of a repair team sent to a remote arctic outpost and unravel what lies waiting in the ice below."
+    },
+    {
+        "title": "Lake Clarity",
+        "broadcat": "Horror",
+        "subcat": "NaN",
+        "genre": "NaN",
+        "summary": "Five teens head up to Camp Clarity to celebrate their last summer together, but little do they know they're about to stumble on dark secrets that surround the lake."
+    },
+    {
+        "title": "Small Town Horror",
+        "broadcat": "Horror",
+        "subcat": "NaN",
+        "genre": "NaN",
+        "summary": "Ryan Jennings ran from the horrors of Crayton 18 years ago. Now is is coming back to face his greatest fears and search for answers."
+    },
+    {
+        "title": "Spines",
+        "broadcat": "Horror",
+        "subcat": "NaN",
+        "genre": "Mystery",
+        "summary": "Two months ago, Wren woke up covered in blood, suffering from memory loss, and surrounded by the remnants of some strange cult ritual. SPINES is the story of her search for answers."
+    },
+    {
+        "title": "Mabel",
+        "broadcat": "Horror",
+        "subcat": "Slow Build Creepy",
+        "genre": "Supernatural",
+        "summary": "A podcast about ghosts, family secrets, strange houses, and missed connections."
+    },
+    {
+        "title": "Palimpsest",
+        "broadcat": "Horror",
+        "subcat": "Slow Build Creepy",
+        "genre": "NaN",
+        "summary": "A bi-weekly audio drama about memory, identity, and the things that haunt us."
+    },
+    {
+        "title": "Station to Station",
+        "broadcat": "Horror",
+        "subcat": "Slow Build Creepy",
+        "genre": "Mystery",
+        "summary": "Dr. Miranda Quan's lab partner is MIA. But his notes have made it onto the research ship headed into the North Pacific \u2014 along with a sinister secret that endangers everyone aboard."
+    },
+    {
+        "title": "Judgement Night Radio Hour",
+        "broadcat": "Horror",
+        "subcat": "Southern Gothic",
+        "genre": "Anthology",
+        "summary": "A fiction anthology podcast featuring lurid, rousing tales of existential angst, metaphysical mayhem, spiritual crisis, sin, repentance, redemption, justice, and judgment."
+    },
+    {
+        "title": "The Ghost Radio Project",
+        "broadcat": "Horror",
+        "subcat": "Southern Gothic",
+        "genre": "Supernatural",
+        "summary": "Folks call them the Ghosts. And theirs are the voices of the people, of the forgotten, of the Outlands."
+    },
+    {
+        "title": "Alice Isn't Dead",
+        "broadcat": "Horror",
+        "subcat": "Spooky",
+        "genre": "Mystery",
+        "summary": "A truck driver searches across America for the wife she had long assumed was dead."
+    },
+    {
+        "title": "The Bridge",
+        "broadcat": "Horror",
+        "subcat": "Spooky",
+        "genre": "NaN",
+        "summary": "Watchtower 10 sits in the middle of the Atlantic Ocean, keeping watch over the Transcontinental Bridge. Each watchtower broadcasts regular traffic reports to ensure that proper safety precautions are taken."
+    },
+    {
+        "title": "Mercury: A Broadcast of Hope",
+        "broadcat": "Horror",
+        "subcat": "Zombies",
+        "genre": "Post Apocalypse",
+        "summary": "What do you do when you\u2019re trapped in a radio station during the zombie apocalypse? You help people."
+    },
+    {
+        "title": "We're Alive",
+        "broadcat": "Horror",
+        "subcat": "Zombies",
+        "genre": "Post Apocalypse",
+        "summary": "For Michael Cross, the world as he knew it ended in an instant. One minute, he\u2019s in college, and in the next, rioters are roaming the highway around him, breaking into cars, and literally tearing people apart."
+    },
+    {
+        "title": "1994",
+        "broadcat": "Comedy",
+        "subcat": "Comedic Fantasy",
+        "genre": "Fantasy,Adventure",
+        "summary": "It\u2019s 1994 and Scott's bored with his sleepy Arizona suburb. He wants excitement, but he might end up biting off more than he can chew when he signs up for the roadtrip of a lifetime."
+    },
+    {
+        "title": "Alba Salix",
+        "broadcat": "Comedy",
+        "subcat": "Comedic Fantasy",
+        "genre": "Fantasy",
+        "summary": "Farloria\u2019s Royal Physician has her work cut out for her. As head witch and the only regular staff member at the new House of Healing, Alba\u2019s got an endless lineup of patients and royalty to please."
+    },
+    {
+        "title": "Hello from the Magic Tavern",
+        "broadcat": "Comedy",
+        "subcat": "Comedic Fantasy",
+        "genre": "Fantasy,Isekai",
+        "summary": "Annie fell through a magical dimensional portal behind a Burger King in Chicago and found myself in a strange magical land called \u201cFoon.\u201d"
+    },
+    {
+        "title": "Arden",
+        "broadcat": "Comedy",
+        "subcat": "Crime Comedy",
+        "genre": "Mystery,Satire",
+        "summary": "A comedic satire of true crime and loose retelling of Romeo and Juliet. The first season follows a journalist and a detective as they work to solve the 10-year-old disappearance of starlet Julie Capsom."
+    },
+    {
+        "title": "The Amelia Project",
+        "broadcat": "Comedy",
+        "subcat": "Crime Comedy",
+        "genre": "NaN",
+        "summary": "The Amelia Project offers a very special service: Faking its clients' deaths! Its eccentric clientele includes cult leaders, politicians, and porn stars, all desperate to disappear and start over."
+    },
+    {
+        "title": "Victoriocity",
+        "broadcat": "Comedy",
+        "subcat": "Crime Comedy",
+        "genre": "Historical Fiction,Mystery",
+        "summary": "Even Greater London, 1887. In this vast metropolis, Inspector Archibald Fleet and journalist Clara Entwhistle investigate a murder, only to find themselves at the centre of a conspiracy of impossible proportions."
+    },
+    {
+        "title": "A Scottish Podcast",
+        "broadcat": "Comedy",
+        "subcat": "Monster Comedy",
+        "genre": "NaN",
+        "summary": "Lee wants to see his show The Terror Files mentioned up there alongside podcasts like The Black Tapes, Limetown, and The Message. And he\u2019ll stop at nothing to achieve it."
+    },
+    {
+        "title": "Attention HellMart Shoppers!",
+        "broadcat": "Comedy",
+        "subcat": "Monster Comedy",
+        "genre": "Horror",
+        "summary": "A serialized horror comedy following the adventures of the staff of HelloMart, a big box superstore unfortunately built on the buried gates of hell."
+    },
+    {
+        "title": "Bubble",
+        "broadcat": "Comedy",
+        "subcat": "Monster Comedy",
+        "genre": "Romance",
+        "summary": "A small band of monster killers struggles to make ends meet and find love in a nightmarish version of the gig economy."
+    },
+    {
+        "title": "EOS10",
+        "broadcat": "Comedy",
+        "subcat": "Space Comedy",
+        "genre": "Science Fiction",
+        "summary": "The stories of two maladjusted doctors and their medical team aboard an intergalactic travel hub on the edges of deep space."
+    },
+    {
+        "title": "MarsCorp",
+        "broadcat": "Comedy",
+        "subcat": "Space Comedy",
+        "genre": "Science Fiction",
+        "summary": "A 12-part scripted comedy podcast about Station Supervisor E.L. Hob\u2019s first year at MarsCorp, a terraforming colony established on the red planet in 2070."
+    },
+    {
+        "title": "Mission to Zyxx",
+        "broadcat": "Comedy",
+        "subcat": "Space Comedy",
+        "genre": "Science Fiction",
+        "summary": "An improvised science fiction podcast following a team of ambassadors as they attempt to establish diplomatic relations with planets in a remote and chaotic sector of space."
+    },
+    {
+        "title": "Solutions to Problems",
+        "broadcat": "Comedy",
+        "subcat": "Space Comedy",
+        "genre": "Science Fiction",
+        "summary": "A fictional, Dear-Abby-style advice podcast set on a space station in some version of the future hovering over some version of Earth."
+    },
+    {
+        "title": "StarTripper!",
+        "broadcat": "Comedy",
+        "subcat": "Space Comedy",
+        "genre": "Science Fiction",
+        "summary": "A bureaucrat has left it all behind and bought a spaeship, known to the wise as a \u201cStarTripper.\u201d Together with the onboard AI, he\u2019s looking for a good time across the stars!"
+    },
+    {
+        "title": "Fall of the House of Sunshine",
+        "broadcat": "Weird",
+        "subcat": "Musical",
+        "genre": "Comedy,Adventure",
+        "summary": "A musical comedy adventure about teeth-cultists vs. evil puppets."
+    },
+    {
+        "title": "Kings Fall AM",
+        "broadcat": "Weird",
+        "subcat": "Radio Broadcast",
+        "genre": "Supernatural",
+        "summary": "A lonely little mountain town's late-night AM talk radio show and its paranormal, peculiar happenings and inhabitants."
+    },
+    {
+        "title": "Welcome to Night Vale",
+        "broadcat": "Weird",
+        "subcat": "Radio Broadcast",
+        "genre": "Mystery",
+        "summary": "A podcast in the style of community updates for the small desert town of Night Vale, featuring local weather, news, announcements from the Sheriff's Secret Police, mysterious lights in the night sky, dark hooded figures with unknowable powers, and cultural events."
+    },
+    {
+        "title": "Death by Dying",
+        "broadcat": "Weird",
+        "subcat": "Trippy",
+        "genre": "NaN",
+        "summary": "An obituary podcast dedicated to documenting the unfortunate and mysterious deaths of the beloved townsfolk of Crestfall, Idaho."
+    },
+    {
+        "title": "The Orbiting Human Circus (of the Air)",
+        "broadcat": "Weird",
+        "subcat": "Trippy",
+        "genre": "Comedy,Adventure,Mystery",
+        "summary": "A janitor stumbles into a series of surreal and comic adventures as he becomes part of a mystery: what's the secret behind the impossible live radio show being broadcast from the tower\u2019s top?"
+    },
+    {
+        "title": "Within the Wires",
+        "broadcat": "Weird",
+        "subcat": "Trippy",
+        "genre": "NaN",
+        "summary": "In the first season, the listener, a medical inmate at a place called the Institute, receives guidance from the mysterious narrator of instructional relaxation cassettes."
+    },
+    {
+        "title": "The Cryptonaturalist",
+        "broadcat": "Weird",
+        "subcat": "Weird and Folksy",
+        "genre": "NaN",
+        "summary": "A scripted bi-weekly podcast that explores strange nature. A bit true. Part poetry. Mostly fiction."
+    },
+    {
+        "title": "Cocotazo Audio Theatre",
+        "broadcat": "NaN",
+        "subcat": "Anthology",
+        "genre": "NaN",
+        "summary": "An anthology show crossed with a traditional stage season, presenting work from creators of all backgrounds with a focus on highlighting artists in the Latin\u00e9 and Puerto Rican communities."
+    },
+    {
+        "title": "The Big Loop",
+        "broadcat": "NaN",
+        "subcat": "Anthology",
+        "genre": "NaN",
+        "summary": "Every season features six distinct episodes highlighting the strange, wonderful, and often harrowing experiences of those living on the outer edges of the known world."
+    },
+    {
+        "title": "The Theatre of Tomorrow",
+        "broadcat": "Anthologies",
+        "subcat": "Anthology",
+        "genre": "Science Fiction,Horror,Mystery",
+        "summary": "Science, Horror, and Mystery... For your ears."
+    },
+    {
+        "title": "The Thrilling Adventure Hour",
+        "broadcat": "Anthologies",
+        "subcat": "Anthology",
+        "genre": "NaN",
+        "summary": "A NEW new time podcast in the style of OLD old-time radio."
+    },
+    {
+        "title": "The Truth",
+        "broadcat": "Anthologies",
+        "subcat": "Anthology",
+        "genre": "NaN",
+        "summary": "Movies for your ears: short stories that are sometimes dark, sometimes funny, and always intriguing. Each story is different, and usually 10 to 20 minutes long."
+    },
+    {
+        "title": "Darkest Night",
+        "broadcat": "Anthologies",
+        "subcat": "Horror Anthology",
+        "genre": "Horror,Anthology",
+        "summary": "Each chapter delves into the last memories of the recently deceased, slowly revealing a horrifying master plan."
+    },
+    {
+        "title": "Knifepoint Horror",
+        "broadcat": "Anthologies",
+        "subcat": "Horror Anthology",
+        "genre": "Horror,Anthology,Supernatural",
+        "summary": "These tales of supernatural suspense by Soren Narnia adhere to the most primal element of storytelling: a single human voice describing events exactly as it experienced them."
+    },
+    {
+        "title": "Liberty: Tales from the Tower",
+        "broadcat": "Anthologies",
+        "subcat": "Horror Anthology",
+        "genre": "Horror,Anthology",
+        "summary": "Standalone stories of myths, legends, and horror to haunt the Citizens of Atrius."
+    },
+    {
+        "title": "The No Sleep Podcast",
+        "broadcat": "Anthologies",
+        "subcat": "Horror Anthology",
+        "genre": "Horror,Anthology",
+        "summary": "This is a horror fiction podcast. It is intended for mature adults, not the faint of heart. Join us at your own risk..."
+    },
+    {
+        "title": "Escape Pod",
+        "broadcat": "Anthologies",
+        "subcat": "Short Stories",
+        "genre": "Science Fiction,Anthology",
+        "summary": "Science fiction short stories."
+    },
+    {
+        "title": "LeVar Burton Reads",
+        "broadcat": "Anthologies",
+        "subcat": "Short Stories",
+        "genre": "Anthology",
+        "summary": "Short stories read dramatically with accompanying music."
+    },
+    {
+        "title": "PodCastle",
+        "broadcat": "Anthologies",
+        "subcat": "Short Stories",
+        "genre": "Anthology,Fantasy",
+        "summary": "Fantasy short stories."
+    },
+    {
+        "title": "Pseudopod",
+        "broadcat": "Anthologies",
+        "subcat": "Short Stories",
+        "genre": "Anthology,Horror",
+        "summary": "Horror short stories."
+    }
+]
